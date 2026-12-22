@@ -81,6 +81,7 @@
   <li><strong>Unemployment</strong> — INSEE, Taux de chômage localisé trimestriel (2026-Q3), département level.</li>
   <li><strong>EV charging</strong> — IRVE consolidation (infrastructures de recharge pour véhicules électriques) via transport.data.gouv.fr: public charge points (points de charge), département level, with INSEE population for per-capita rates.</li>
   <li><strong>Life expectancy</strong> — INSEE, La situation démographique: espérance de vie à la naissance by département, latest year published (male and female values averaged).</li>
+  <li><strong>Tourist accommodation capacity</strong> — INSEE, Tourisme (DS_TOUR_CAP): bed-spaces (place-lits) in hotels, tourist and other short-stay accommodation, campsites, holiday villages, tourist residences and youth hostels, département level.</li>
 </ul>
 <p><strong>Licence notice:</strong> This site uses Base DVF, INSEE, Carte des loyers and IRVE (transport.data.gouv.fr) data, used under the <a href="https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licence-Ouverte-v2.0.pdf" rel="noopener">Licence Ouverte / Open Licence 2.0</a>. This site is independent and is not endorsed by the DGFiP or INSEE.</p>
 
@@ -121,6 +122,10 @@
 </ul>
 <p>The weights sum to 100. Each axis is ranked as a percentile across départements, then blended with these weights. A département missing an axis keeps its score with the remaining weights re-normalised; one with no data at all scores a neutral 50. Rent burden — the annual rent for a representative <strong>45 m²</strong> home against local median income — is shown on département pages for context, but it is deliberately <em>not</em> a score axis: it overlaps with yield and affordability, and the 45 m² assumption would weight small dwellings. The Market Score is a quick comparative signal, not a recommendation.</p>
 
+
+<h2>Short-term rental context</h2>
+<p>For anyone weighing an Airbnb-style let, each département page shows the official <strong>tourist accommodation capacity</strong> from INSEE's tourism statistics (DS_TOUR_CAP): bed-spaces (<em>place-lits</em>) across six accommodation types — hotels, tourist and other short-stay accommodation, campsites, holiday villages, tourist residences and youth hostels — plus the <strong>short-stay</strong> subset, the stock most exposed to Airbnb-style letting. The <a href="./rankings/most-tourist-beds.html">most tourist accommodation</a> ranking shows where that capacity concentrates.</p>
+<p><strong>What it is and is not:</strong> this is a census of all official tourist accommodation, not a count of active short-let listings, and it says nothing about occupancy or nights actually let. A large capacity marks a tourism-heavy market — alpine (Savoie, Haute-Savoie), coastal (Var, Hérault, Charente-Maritime, Vendée) and Paris — where second homes, short-let demand and local registration rules shape the rental market. It is a demand-pressure proxy, not a measure of Airbnb activity.</p>
 
 <h2>Geographic coverage</h2>
 <p>We publish pages for each <strong>département</strong> in metropolitan France (including Corsica's 2A and 2B) and the overseas départements covered by the data — 97 départements with DVF data in S1 2026. Base DVF's standard extract does not cover <strong>Moselle (57)</strong>, which retains its historic livre foncier, and <strong>Mayotte (976)</strong> is absent from the current file; both are therefore omitted.</p>
