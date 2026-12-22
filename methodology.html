@@ -108,15 +108,16 @@
 <p><strong>Inputs and licensing:</strong> prices from Base DVF (DGFiP); median living standards from INSEE Filosofi 2021; rents from the Carte des loyers (DGALN / OLAP); unemployment from INSEE's quarterly localised unemployment statistics. All are used under the Licence Ouverte / Open Licence 2.0. The fair value gap is a statistical model of département-level averages — not a valuation of any individual property, and not investment advice.</p>
 
 <h2>The market score</h2>
-<p>Each département also gets a 0–100 <strong>Market Score</strong> — a weighted blend of percentile ranks across seven axes:</p>
+<p>Each département also gets a 0–100 <strong>Market Score</strong> — a weighted blend of percentile ranks across eight axes:</p>
 <ul>
-  <li><strong>Gross rental yield</strong> — annual predicted rent ÷ median transaction price per m² × 100 (weight 30, higher is better).</li>
-  <li><strong>Income-to-price</strong> — local median living standards ÷ median price per m² (weight 20, higher is better).</li>
-  <li><strong>Annual price growth</strong> — the S1-over-S1 median change (weight 15, higher is better).</li>
-  <li><strong>Transaction volume</strong> — qualified DVF sales (weight 10, higher is better).</li>
-  <li><strong>Unemployment</strong> — INSEE localised quarterly rate (weight 10, <em>lower</em> is better).</li>
-  <li><strong>EV charging infrastructure</strong> — public charge points per 100,000 residents, counted from the IRVE consolidation (weight 10, higher is better).</li>
+  <li><strong>Gross rental yield</strong> — annual predicted rent ÷ median transaction price per m² × 100 (weight 26, higher is better).</li>
+  <li><strong>Income-to-price</strong> — local median living standards ÷ median price per m² (weight 18, higher is better).</li>
+  <li><strong>Annual price growth</strong> — the S1-over-S1 median change (weight 14, higher is better).</li>
+  <li><strong>Transaction volume</strong> — qualified DVF sales (weight 9, higher is better).</li>
+  <li><strong>Unemployment</strong> — INSEE localised quarterly rate (weight 9, <em>lower</em> is better).</li>
+  <li><strong>EV charging infrastructure</strong> — public charge points per 100,000 residents, counted from the IRVE consolidation (weight 9, higher is better).</li>
   <li><strong>Life expectancy</strong> — INSEE espérance de vie à la naissance, male and female averaged (weight 5, higher is better).</li>
+  <li><strong>DPE regulatory risk</strong> — the share of diagnosed homes rated <strong>F or G</strong> (<em>passoires thermiques</em>) in ADEME's aggregated DPE open data (weight 10, <em>lower</em> is better). France bans letting G-rated homes from 2025 and F-rated ones from 2028 under the loi Climat et résilience, so a heavy F/G stock is a regulatory liability for buy-to-let buyers — a France-specific axis with no UK equivalent, where EPC ratings instead carry a "potential" upgrade rating.</li>
 </ul>
 <p>The weights sum to 100. Each axis is ranked as a percentile across départements, then blended with these weights. A département missing an axis keeps its score with the remaining weights re-normalised; one with no data at all scores a neutral 50. Rent burden — the annual rent for a representative <strong>45 m²</strong> home against local median income — is shown on département pages for context, but it is deliberately <em>not</em> a score axis: it overlaps with yield and affordability, and the 45 m² assumption would weight small dwellings. The Market Score is a quick comparative signal, not a recommendation.</p>
 
@@ -131,6 +132,7 @@
   <li><strong>Mix effects.</strong> A half-year median moves when the <em>mix</em> of properties sold changes (more Paris flats, fewer farmhouses), not only when like-for-like prices move. Small départements are more exposed.</li>
   <li><strong>Income data is from 2021.</strong> Filosofi 2021 is the latest full département-level release; it is a level anchor for the model, not a current-year signal.</li>
   <li><strong>Rents are model predictions.</strong> Carte des loyers gives predicted rents ("loyer prédit") from observed listings; they are indicators, not measured lease data.</li>
+  <li><strong>DPE share is diagnosis-based.</strong> The F/G share comes from ADEME's aggregate of issued diagnostics — it reflects the diagnosed stock, not the whole housing stock, and diagnoses differ in age and methodology.</li>
   <li><strong>Medians, not valuations.</strong> The figures describe the market, not any individual property.</li>
 </ul>
 
