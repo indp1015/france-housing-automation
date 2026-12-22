@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%231a3d5c'/%3E%3Ctext x='50' y='70' font-size='60' text-anchor='middle' fill='white' font-family='Arial,sans-serif' font-weight='bold'%3EF%3C/text%3E%3C/svg%3E">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Loir-et-Cher House Prices — Median €/m², Trends &amp; Fair Value | France Housing Data</title>
+  <meta name="description" content="House prices in Loir-et-Cher (département 41): the latest Base DVF data, S1 2026. See median price per m², annual change, transaction volumes and how Loir-et-Cher compares with the rest of France.">
+  
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://france-housing.dataindp.com/"},
+    {"@type": "ListItem", "position": 2, "name": "Centre-Val de Loire", "item": "https://france-housing.dataindp.com/areas.html"},
+    {"@type": "ListItem", "position": 3, "name": "Loir-et-Cher"}
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "What is the median house price in Loir-et-Cher?",
+     "acceptedAnswer": {"@type": "Answer", "text": "The median transaction price in Loir-et-Cher was €1,602/m² of living area in S1 2026, based on 2,183 qualified sales in Base DVF (DGFiP). Annual change versus S1 2025 was +-0.0%."}},
+    {"@type": "Question", "name": "Are house prices rising or falling in Loir-et-Cher?",
+     "acceptedAnswer": {"@type": "Answer", "text": "In S1 2026, prices in Loir-et-Cher were +-0.0% compared with S1 2025 (broadly flat compared with a year earlier)."}},
+    {"@type": "Question", "name": "How does Loir-et-Cher compare with the French average house price?",
+     "acceptedAnswer": {"@type": "Answer", "text": "At €1,602/m², Loir-et-Cher is 47.9% below the national average of €3,073/m². It ranks 23 of 97 départements by median price."}},
+    {"@type": "Question", "name": "Is Loir-et-Cher overvalued or undervalued?",
+     "acceptedAnswer": {"@type": "Answer", "text": "Loir-et-Cher trades broadly in line with its fundamentals — within ±15% of the value its local incomes, rents and employment imply."}},
+    {"@type": "Question", "name": "Where does the Loir-et-Cher price data come from?",
+     "acceptedAnswer": {"@type": "Answer", "text": "From Base DVF (Demandes de valeurs foncières), the French government's official transaction database compiled by the DGFiP and published under the Licence Ouverte 2.0."}}
+  ]
+}
+</script>
+
+  <link rel="canonical" href="https://france-housing.dataindp.com/areas/loir-et-cher.html">
+  <meta property="og:title" content="Loir-et-Cher House Prices — Median €/m², Trends &amp; Fair Value | France Housing Data">
+  <meta property="og:description" content="House prices in Loir-et-Cher (département 41): the latest Base DVF data, S1 2026. See median price per m², annual change, transaction volumes and how Loir-et-Cher compares with the rest of France.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://france-housing.dataindp.com/areas/loir-et-cher.html">
+  <meta property="og:site_name" content="France Housing Data">
+  <meta property="og:image" content="https://france-housing.dataindp.com/static/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "France Housing Data",
+  "url": "https://france-housing.dataindp.com",
+  "description": "French house prices by département: median prices per m², annual change, transaction volumes and fair-value valuations from official DVF and INSEE data.",
+  "publisher": {
+    "@type": "Organization",
+    "name": "France Housing Data",
+    "url": "https://france-housing.dataindp.com"
+  }
+}
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+  <link rel="stylesheet" href="../static/style.css?v=20261223a">
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2850461542641038"
+       crossorigin="anonymous"></script>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-RPS0MR3SX5"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-RPS0MR3SX5');
+  </script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container">
+    <div class="header-top">
+      <a href="../" class="logo">France Housing Data</a>
+    </div>
+    <nav>
+      <a href="../">Home</a>
+      <a href="../areas.html">All Départements</a>
+      <a href="../rankings/most-undervalued.html">Fair Value</a>
+      <a href="../rankings/most-expensive.html">Rankings</a>
+      <a href="../methodology.html">Methodology</a>
+      <a href="../about.html">About</a>
+    </nav>
+  </div>
+</header>
+
+<div class="container ad-slot ad-top">
+</div>
+
+<main class="container">
+
+<nav class="breadcrumb"><a href="../">Home</a> › <a href="../areas.html">Centre-Val de Loire</a> › <span>Loir-et-Cher</span></nav>
+
+<article>
+<h1>Loir-et-Cher House Prices <span class="dept-code">(département 41)</span></h1>
+<p class="page-meta">Base DVF (DGFiP) · updated S1 2026</p>
+
+<section class="stat-cards">
+  <div class="stat-card"><div class="stat-label">Median price</div><div class="stat-value">€1,602/m²</div><div class="stat-sub">S1 2026</div></div>
+  <div class="stat-card"><div class="stat-label">Annual change</div><div class="stat-value up">+-0.0%</div><div class="stat-sub">vs S1 2025</div></div>
+  <div class="stat-card"><div class="stat-label">Transactions</div><div class="stat-value">2,183</div><div class="stat-sub">qualified sales, S1 2026</div></div>
+  <div class="stat-card"><div class="stat-label">Price rank</div><div class="stat-value">23</div><div class="stat-sub">of 97 départements</div></div>
+</section>
+
+<section class="verdict-block verdict-fair">
+  <h2>The Data Verdict: is Loir-et-Cher fairly priced?</h2>
+  <div class="verdict-banner">
+    <span class="verdict-badge verdict-fair">Fairly valued</span>
+    <span class="verdict-fv">Fair value gap: <strong>-14.9%</strong></span>
+  </div>
+  <p>Loir-et-Cher trades broadly in line with its fundamentals — within ±15% of the value its local incomes, rents and employment imply.</p>
+  <div class="stat-cards">
+    <div class="stat-card"><div class="stat-label">Median rent</div><div class="stat-value">N/A</div><div class="stat-sub">per m²/month, Carte des loyers</div></div>
+    <div class="stat-card"><div class="stat-label">Gross yield</div><div class="stat-value">7.0%</div><div class="stat-sub">rent ÷ price, per m²</div></div>
+    <div class="stat-card"><div class="stat-label">Price-to-income</div><div class="stat-value">0.1×</div><div class="stat-sub">price ÷ median income (m² basis)</div></div>
+    <div class="stat-card"><div class="stat-label">Market score</div><div class="stat-value">66 / 100</div><div class="stat-sub">yield·income·growth blend</div></div>
+  </div>
+  <p class="chart-note">Fair value is estimated from a cross-sectional regression of log prices on median living standards (INSEE Filosofi), predicted rents (Carte des loyers) and the local unemployment rate (INSEE), across French départements. Positive gaps mean prices run ahead of fundamentals. Full formula, coefficients and R² on the <a href="../methodology.html">methodology page</a>.</p>
+</section>
+
+<h2>Loir-et-Cher price comparison, S1 2025 vs S1 2026</h2>
+<p>Median transaction price per m² of living area, houses and apartments combined:</p>
+<div class="chart-wrapper">
+  <svg viewBox="0 0 760 150" width="100%" role="img" aria-label="Median price per m2, S1 2025 versus S1 2026" xmlns="http://www.w3.org/2000/svg"><rect x="0" y="0" width="760" height="150" fill="#f8fafc" rx="6"/><text x="12" y="47" font-size="13" fill="#64748b">S1 2025</text><rect x="110" y="32" width="495.7" height="26" fill="#94a3b8" rx="4"/><text x="607.7" y="50" font-size="13" fill="#1a3d5c">€1,603/m²</text><text x="12" y="103" font-size="13" fill="#64748b">S1 2026</text><rect x="110" y="88" width="495.5" height="26" fill="#1a3d5c" rx="4"/><text x="607.5" y="106" font-size="13" fill="#1a3d5c">€1,602/m²</text></svg>
+</div>
+<p class="chart-note">Source: Base DVF (DGFiP). Medians of qualified sales (Vente, houses and apartments), Licence Ouverte 2.0.</p>
+
+<h2>What's happening in the Loir-et-Cher housing market</h2>
+The median transaction price in Loir-et-Cher was <strong>€1,602/m²</strong> of living area in S1 2026, based on 2,183 qualified sales recorded in Base DVF — broadly flat compared with a year earlier versus S1 2025. In S1 2025 the median was €1,603/m² (2,178 sales).
+Prices in Loir-et-Cher have been broadly flat compared with a year earlier. That half-year-on-half-year move describes a <strong>stable</strong> market. Medians are robust to one-off sales, but half-year figures for small départements can still swing with the mix of properties sold.
+At €1,602/m², Loir-et-Cher is 47.9% below the national average of €3,073/m². It ranks 23 of 97 départements by median price.
+
+<h3>Key metrics for Loir-et-Cher</h3>
+<table class="data-table">
+  <thead><tr><th>Indicator</th><th>Value</th><th>Source</th></tr></thead>
+  <tbody>
+  <tr><td>Median price, S1 2026</td><td>€1,602/m²</td><td>Base DVF</td></tr>
+  <tr><td>Median price, S1 2025</td><td>€1,603/m²</td><td>Base DVF</td></tr>
+  <tr><td>Annual change</td><td class="up">+-0.0%</td><td>Base DVF</td></tr>
+  <tr><td>Qualified sales</td><td>2,183</td><td>Base DVF</td></tr>
+  <tr><td>Median rent</td><td>N/A</td><td>Carte des loyers</td></tr>
+  <tr><td>Gross yield</td><td>7.0%</td><td>computed</td></tr>
+  <tr><td>Median living standards</td><td>N/A</td><td>INSEE Filosofi 2021</td></tr>
+  <tr><td>Unemployment rate</td><td>6.7%</td><td>INSEE, 2026-Q3</td></tr>
+  </tbody>
+</table>
+
+<h3>Sales volumes in Loir-et-Cher</h3>
+In S1 2026, Loir-et-Cher recorded about <strong>2,183 qualified sales</strong> in Base DVF (houses and apartments combined). DVF transactions are added continuously as notarial deeds are registered, so figures for the most recent months keep growing.
+<p class="chart-note">Counts include houses and apartments with a valid price and living area. "Vente en l'état futur d'achèvement" (off-plan) sales are excluded.</p>
+
+<h3>How Loir-et-Cher compares</h3>
+<ul>
+  <li><strong>Versus France:</strong> 47.9% below the national average of €3,073/m².</li>
+  <li><strong>Versus Centre-Val de Loire:</strong> 14.7% below the Centre-Val de Loire average of €1,879/m².</li>
+  <li><strong>Price rank:</strong> 23 of 97 départements with DVF data.</li>
+  <li><strong>Market phase:</strong> stable — based on the S1 2025 → S1 2026 median move.</li>
+</ul>
+
+<h2>Frequently asked questions about Loir-et-Cher house prices</h2>
+<div class="faq">
+  <h3>What is the median house price in Loir-et-Cher?</h3>
+  <p>The median transaction price in Loir-et-Cher was <strong>€1,602/m²</strong> of living area in S1 2026, based on 2,183 qualified sales in Base DVF (DGFiP). Annual change versus S1 2025 was +-0.0%.</p>
+  <h3>Are house prices rising or falling in Loir-et-Cher?</h3>
+  <p>In S1 2026, prices were +-0.0% compared with S1 2025 (broadly flat compared with a year earlier). The previous half-year median was €1,603/m² from 2,178 sales.</p>
+  <h3>How does Loir-et-Cher compare with the French average?</h3>
+  <p>At €1,602/m², Loir-et-Cher is 47.9% below the national average of €3,073/m².</p>
+  <h3>Is Loir-et-Cher overvalued or undervalued?</h3>
+  <p>Loir-et-Cher trades broadly in line with its fundamentals — within ±15% of the value its local incomes, rents and employment imply.</p>
+  <h3>Where does this data come from?</h3>
+  <p>From Base DVF (Demandes de valeurs foncières), the French government's official transaction database compiled by the DGFiP from notarial deeds, published as open data under the Licence Ouverte 2.0. Income and unemployment context comes from INSEE. See our <a href="../methodology.html">methodology page</a> for details.</p>
+</div>
+
+<h2>Explore more départements</h2>
+<p>More départements in Centre-Val de Loire with DVF data:</p>
+<ul class="link-list">
+
+  <li><a href="../areas/indre-et-loire.html">Indre-et-Loire house prices</a> — €2,430/m² (+1.9%)</li>
+
+  <li><a href="../areas/loiret.html">Loiret house prices</a> — €2,000/m² (+1.8%)</li>
+
+  <li><a href="../areas/eure-et-loir.html">Eure-et-Loir house prices</a> — €1,950/m² (+0.2%)</li>
+
+  <li><a href="../areas/cher.html">Cher house prices</a> — €1,287/m² (-1.4%)</li>
+
+  <li><a href="../areas/indre.html">Indre house prices</a> — €1,129/m² (+0.6%)</li>
+
+</ul>
+</article>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>&copy; 2026 France Housing Data. French property transaction data from Base DVF (DGFiP), published under the Licence Ouverte / Open Licence 2.0.</p>
+    <nav>
+      <a href="../">Home</a>
+      <a href="../areas.html">All Départements</a>
+      <a href="../rankings/most-undervalued.html">Fair Value</a>
+      <a href="../rankings/most-expensive.html">Rankings</a>
+      <a href="../methodology.html">Methodology</a>
+      <a href="../about.html">About</a>
+      <a href="../contact.html">Contact</a>
+    </nav>
+
+    <p class="disclaimer">
+      Price data: <strong>Base DVF — Demandes de valeurs foncières (DGFiP)</strong>. Used under the
+      <a href="https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licence-Ouverte-v2.0.pdf" target="_blank" rel="noopener">Licence Ouverte / Open Licence 2.0</a>.
+      Income and unemployment data: <strong>INSEE</strong> (Filosofi, Taux de chômage localisé).
+      Rent data: <strong>Carte des loyers</strong> (DGALN / OLAP), also under the Licence Ouverte.
+      This site is independent and not endorsed by the DGFiP or INSEE.<br>
+      Prices are median transaction prices per m² of living area for houses and apartments combined, half-year (S1) compared year on year.
+    </p>
+
+    <p class="footer-attribution">
+      Base DVF — <a href="https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres/" target="_blank" rel="noopener">data.gouv.fr/demandes-de-valeurs-foncieres</a>
+      · Licence — <a href="https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licence-Ouverte-v2.0.pdf" target="_blank" rel="noopener">Licence Ouverte 2.0</a>
+    </p>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%231a3d5c'/%3E%3Ctext x='50' y='70' font-size='60' text-anchor='middle' fill='white' font-family='Arial,sans-serif' font-weight='bold'%3EF%3C/text%3E%3C/svg%3E">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>All Départements — French House Prices by Département | France Housing Data</title>
+  <meta name="description" content="Every French département with Base DVF transaction data: 97 départements with median prices per m², annual change and transaction volumes, S1 2026.">
+  
+  <link rel="canonical" href="https://france-housing.dataindp.com/areas.html">
+  <meta property="og:title" content="All Départements — French House Prices by Département | France Housing Data">
+  <meta property="og:description" content="Every French département with Base DVF transaction data: 97 départements with median prices per m², annual change and transaction volumes, S1 2026.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://france-housing.dataindp.com/areas.html">
+  <meta property="og:site_name" content="France Housing Data">
+  <meta property="og:image" content="https://france-housing.dataindp.com/static/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "France Housing Data",
+  "url": "https://france-housing.dataindp.com",
+  "description": "French house prices by département: median prices per m², annual change, transaction volumes and fair-value valuations from official DVF and INSEE data.",
+  "publisher": {
+    "@type": "Organization",
+    "name": "France Housing Data",
+    "url": "https://france-housing.dataindp.com"
+  }
+}
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+  <link rel="stylesheet" href="./static/style.css?v=20261223a">
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2850461542641038"
+       crossorigin="anonymous"></script>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-RPS0MR3SX5"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-RPS0MR3SX5');
+  </script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container">
+    <div class="header-top">
+      <a href="./" class="logo">France Housing Data</a>
+    </div>
+    <nav>
+      <a href="./">Home</a>
+      <a href="./areas.html">All Départements</a>
+      <a href="./rankings/most-undervalued.html">Fair Value</a>
+      <a href="./rankings/most-expensive.html">Rankings</a>
+      <a href="./methodology.html">Methodology</a>
+      <a href="./about.html">About</a>
+    </nav>
+  </div>
+</header>
+
+<div class="container ad-slot ad-top">
+</div>
+
+<main class="container">
+
+<nav class="breadcrumb"><a href="./">Home</a> › <span>All Départements</span></nav>
+<h1>All 97 départements</h1>
+<p class="page-meta">Base DVF (DGFiP) · S1 2026 · median price per m², houses and apartments combined</p>
+
+<h2>Occitanie (13)</h2>
+<table class="data-table">
+  <thead><tr><th>Département</th><th>Median price</th><th>Annual change</th><th>Sales</th></tr></thead>
+  <tbody>
+  
+  <tr><td><a href="./areas/ariege.html">Ariège</a></td><td>€1,591/m²</td><td class="up">+1.1%</td><td>1,315</td></tr>
+  
+  <tr><td><a href="./areas/aude.html">Aude</a></td><td>€2,037/m²</td><td class="up">+0.7%</td><td>3,946</td></tr>
+  
+  <tr><td><a href="./areas/aveyron.html">Aveyron</a></td><td>€1,700/m²</td><td class="down">-3.6%</td><td>2,086</td></tr>
+  
+  <tr><td><a href="./areas/gard.html">Gard</a></td><td>€2,587/m²</td><td class="up">+0.1%</td><td>5,455</td></tr>
+  
+  <tr><td><a href="./areas/gers.html">Gers</a></td><td>€1,667/m²</td><td class="down">-0.5%</td><td>1,341</td></tr>
+  
+  <tr><td><a href="./areas/haute-garonne.html">Haute-Garonne</a></td><td>€2,866/m²</td><td class="up">+0.0%</td><td>9,577</td></tr>
+  
+  <tr><td><a href="./areas/hautes-pyrenees.html">Hautes-Pyrénées</a></td><td>€1,867/m²</td><td class="up">+0.1%</td><td>2,186</td></tr>
+  
+  <tr><td><a href="./areas/herault.html">Hérault</a></td><td>€3,256/m²</td><td class="down">-0.3%</td><td>10,472</td></tr>
+  
+  <tr><td><a href="./areas/lot.html">Lot</a></td><td>€1,717/m²</td><td class="down">-1.4%</td><td>1,423</td></tr>
+  
+  <tr><td><a href="./areas/lozere.html">Lozère</a></td><td>€1,767/m²</td><td class="up">+12.4%</td><td>504</td></tr>
+  
+  <tr><td><a href="./areas/pyrenees-orientales.html">Pyrénées-Orientales</a></td><td>€2,594/m²</td><td class="up">+1.6%</td><td>5,328</td></tr>
+  
+  <tr><td><a href="./areas/tarn.html">Tarn</a></td><td>€1,809/m²</td><td class="up">+1.3%</td><td>1,768</td></tr>
+  
+  <tr><td><a href="./areas/tarn-et-garonne.html">Tarn-et-Garonne</a></td><td>€1,897/m²</td><td class="up">+0.7%</td><td>1,629</td></tr>
+  
+  </tbody>
+</table>
+
+<h2>Auvergne-Rhône-Alpes (12)</h2>
+<table class="data-table">
+  <thead><tr><th>Département</th><th>Median price</th><th>Annual change</th><th>Sales</th></tr></thead>
+  <tbody>
+  
+  <tr><td><a href="./areas/ain.html">Ain</a></td><td>€2,672/m²</td><td class="up">+1.3%</td><td>3,259</td></tr>
+  
+  <tr><td><a href="./areas/allier.html">Allier</a></td><td>€1,356/m²</td><td class="up">+2.6%</td><td>2,853</td></tr>
+  
+  <tr><td><a href="./areas/ardeche.html">Ardèche</a></td><td>€2,174/m²</td><td class="up">+3.5%</td><td>2,215</td></tr>
+  
+  <tr><td><a href="./areas/cantal.html">Cantal</a></td><td>€1,343/m²</td><td class="down">-3.5%</td><td>1,089</td></tr>
+  
+  <tr><td><a href="./areas/drome.html">Drôme</a></td><td>€2,346/m²</td><td class="up">+1.4%</td><td>3,243</td></tr>
+  
+  <tr><td><a href="./areas/haute-loire.html">Haute-Loire</a></td><td>€1,543/m²</td><td class="down">-0.7%</td><td>1,398</td></tr>
+  
+  <tr><td><a href="./areas/haute-savoie.html">Haute-Savoie</a></td><td>€4,530/m²</td><td class="up">+0.4%</td><td>6,522</td></tr>
+  
+  <tr><td><a href="./areas/isere.html">Isère</a></td><td>€2,659/m²</td><td class="down">-0.3%</td><td>7,020</td></tr>
+  
+  <tr><td><a href="./areas/loire.html">Loire</a></td><td>€1,722/m²</td><td class="up">+-0.0%</td><td>5,709</td></tr>
+  
+  <tr><td><a href="./areas/puy-de-dome.html">Puy-de-Dôme</a></td><td>€2,037/m²</td><td class="up">+0.6%</td><td>5,002</td></tr>
+  
+  <tr><td><a href="./areas/rhone.html">Rhône</a></td><td>€3,725/m²</td><td class="up">+1.5%</td><td>11,365</td></tr>
+  
+  <tr><td><a href="./areas/savoie.html">Savoie</a></td><td>€3,714/m²</td><td class="up">+1.5%</td><td>4,158</td></tr>
+  
+  </tbody>
+</table>
+
+<h2>Nouvelle-Aquitaine (12)</h2>
+<table class="data-table">
+  <thead><tr><th>Département</th><th>Median price</th><th>Annual change</th><th>Sales</th></tr></thead>
+  <tbody>
+  
+  <tr><td><a href="./areas/charente.html">Charente</a></td><td>€1,490/m²</td><td class="down">-0.1%</td><td>2,547</td></tr>
+  
+  <tr><td><a href="./areas/charente-maritime.html">Charente-Maritime</a></td><td>€2,826/m²</td><td class="down">-0.8%</td><td>5,977</td></tr>
+  
+  <tr><td><a href="./areas/correze.html">Corrèze</a></td><td>€1,553/m²</td><td class="up">+0.3%</td><td>862</td></tr>
+  
+  <tr><td><a href="./areas/creuse.html">Creuse</a></td><td>€925/m²</td><td class="up">+0.7%</td><td>1,096</td></tr>
+  
+  <tr><td><a href="./areas/deux-sevres.html">Deux-Sèvres</a></td><td>€1,458/m²</td><td class="down">-1.7%</td><td>2,814</td></tr>
+  
+  <tr><td><a href="./areas/dordogne.html">Dordogne</a></td><td>€1,690/m²</td><td class="down">-1.0%</td><td>3,359</td></tr>
+  
+  <tr><td><a href="./areas/gironde.html">Gironde</a></td><td>€3,333/m²</td><td class="down">-2.4%</td><td>11,436</td></tr>
+  
+  <tr><td><a href="./areas/haute-vienne.html">Haute-Vienne</a></td><td>€1,530/m²</td><td class="down">-1.5%</td><td>2,728</td></tr>
+  
+  <tr><td><a href="./areas/landes.html">Landes</a></td><td>€2,755/m²</td><td class="down">-1.6%</td><td>3,440</td></tr>
+  
+  <tr><td><a href="./areas/lot-et-garonne.html">Lot-et-Garonne</a></td><td>€1,619/m²</td><td class="up">+1.0%</td><td>2,447</td></tr>
+  
+  <tr><td><a href="./areas/pyrenees-atlantiques.html">Pyrénées-Atlantiques</a></td><td>€3,196/m²</td><td class="up">+7.8%</td><td>5,065</td></tr>
+  
+  <tr><td><a href="./areas/vienne.html">Vienne</a></td><td>€1,642/m²</td><td class="up">+0.2%</td><td>2,385</td></tr>
+  
+  </tbody>
+</table>
+
+<h2>Île-de-France (8)</h2>
+<table class="data-table">
+  <thead><tr><th>Département</th><th>Median price</th><th>Annual change</th><th>Sales</th></tr></thead>
+  <tbody>
+  
+  <tr><td><a href="./areas/essonne.html">Essonne</a></td><td>€3,200/m²</td><td class="up">+1.0%</td><td>6,346</td></tr>
+  
+  <tr><td><a href="./areas/hauts-de-seine.html">Hauts-de-Seine</a></td><td>€6,588/m²</td><td class="up">+0.6%</td><td>9,221</td></tr>
+  
+  <tr><td><a href="./areas/paris.html">Paris</a></td><td>€9,857/m²</td><td class="up">+1.6%</td><td>15,541</td></tr>
+  
+  <tr><td><a href="./areas/seine-saint-denis.html">Seine-Saint-Denis</a></td><td>€4,030/m²</td><td class="up">+1.3%</td><td>6,374</td></tr>
+  
+  <tr><td><a href="./areas/seine-et-marne.html">Seine-et-Marne</a></td><td>€3,099/m²</td><td class="up">+1.0%</td><td>7,955</td></tr>
+  
+  <tr><td><a href="./areas/val-d-oise.html">Val-d&#39;Oise</a></td><td>€3,387/m²</td><td class="down">-0.2%</td><td>5,818</td></tr>
+  
+  <tr><td><a href="./areas/val-de-marne.html">Val-de-Marne</a></td><td>€4,813/m²</td><td class="down">-0.3%</td><td>6,915</td></tr>
+  
+  <tr><td><a href="./areas/yvelines.html">Yvelines</a></td><td>€3,852/m²</td><td class="down">-0.3%</td><td>7,416</td></tr>
+  
+  </tbody>
+</table>
+
+<h2>Bourgogne-Franche-Comté (8)</h2>
+<table class="data-table">
+  <thead><tr><th>Département</th><th>Median price</th><th>Annual change</th><th>Sales</th></tr></thead>
+  <tbody>
+  
+  <tr><td><a href="./areas/cote-d-or.html">Côte-d&#39;Or</a></td><td>€2,378/m²</td><td class="down">-1.3%</td><td>3,850</td></tr>
+  
+  <tr><td><a href="./areas/doubs.html">Doubs</a></td><td>€2,192/m²</td><td class="up">+0.4%</td><td>3,609</td></tr>
+  
+  <tr><td><a href="./areas/haute-saone.html">Haute-Saône</a></td><td>€1,213/m²</td><td class="down">-4.0%</td><td>1,590</td></tr>
+  
+  <tr><td><a href="./areas/jura.html">Jura</a></td><td>€1,781/m²</td><td class="up">+3.5%</td><td>1,899</td></tr>
+  
+  <tr><td><a href="./areas/nievre.html">Nièvre</a></td><td>€1,084/m²</td><td class="up">+0.3%</td><td>1,829</td></tr>
+  
+  <tr><td><a href="./areas/saone-et-loire.html">Saône-et-Loire</a></td><td>€1,613/m²</td><td class="up">+1.9%</td><td>3,733</td></tr>
+  
+  <tr><td><a href="./areas/territoire-de-belfort.html">Territoire de Belfort</a></td><td>€1,611/m²</td><td class="up">+1.9%</td><td>942</td></tr>
+  
+  <tr><td><a href="./areas/yonne.html">Yonne</a></td><td>€1,467/m²</td><td class="down">-1.3%</td><td>2,251</td></tr>
+  
+  </tbody>
+</table>
+
+<h2>Grand Est (7)</h2>
+<table class="data-table">
+  <thead><tr><th>Département</th><th>Median price</th><th>Annual change</th><th>Sales</th></tr></thead>
+  <tbody>
+  
+  <tr><td><a href="./areas/ardennes.html">Ardennes</a></td><td>€1,358/m²</td><td class="up">+3.6%</td><td>1,758</td></tr>
+  
+  <tr><td><a href="./areas/aube.html">Aube</a></td><td>€1,565/m²</td><td class="down">-1.6%</td><td>1,327</td></tr>
+  
+  <tr><td><a href="./areas/haute-marne.html">Haute-Marne</a></td><td>€1,058/m²</td><td class="up">+0.9%</td><td>559</td></tr>
+  
+  <tr><td><a href="./areas/marne.html">Marne</a></td><td>€2,116/m²</td><td class="down">-1.1%</td><td>2,800</td></tr>
+  
+  <tr><td><a href="./areas/meurthe-et-moselle.html">Meurthe-et-Moselle</a></td><td>€1,998/m²</td><td class="up">+0.3%</td><td>4,123</td></tr>
+  
+  <tr><td><a href="./areas/meuse.html">Meuse</a></td><td>€1,236/m²</td><td class="up">+8.8%</td><td>1,256</td></tr>
+  
+  <tr><td><a href="./areas/vosges.html">Vosges</a></td><td>€1,458/m²</td><td class="down">-2.3%</td><td>2,528</td></tr>
+  
+  </tbody>
+</table>
+
+<h2>Provence-Alpes-Côte d&#39;Azur (6)</h2>
+<table class="data-table">
+  <thead><tr><th>Département</th><th>Median price</th><th>Annual change</th><th>Sales</th></tr></thead>
+  <tbody>
+  
+  <tr><td><a href="./areas/alpes-maritimes.html">Alpes-Maritimes</a></td><td>€5,107/m²</td><td class="up">+3.0%</td><td>13,014</td></tr>
+  
+  <tr><td><a href="./areas/alpes-de-haute-provence.html">Alpes-de-Haute-Provence</a></td><td>€2,500/m²</td><td class="up">+2.3%</td><td>1,274</td></tr>
+  
+  <tr><td><a href="./areas/bouches-du-rhone.html">Bouches-du-Rhône</a></td><td>€3,779/m²</td><td class="up">+2.6%</td><td>14,166</td></tr>
+  
+  <tr><td><a href="./areas/hautes-alpes.html">Hautes-Alpes</a></td><td>€2,999/m²</td><td class="up">+0.5%</td><td>1,658</td></tr>
+  
+  <tr><td><a href="./areas/var.html">Var</a></td><td>€4,133/m²</td><td class="up">+2.0%</td><td>11,553</td></tr>
+  
+  <tr><td><a href="./areas/vaucluse.html">Vaucluse</a></td><td>€2,791/m²</td><td class="up">+0.5%</td><td>3,987</td></tr>
+  
+  </tbody>
+</table>
+
+<h2>Centre-Val de Loire (6)</h2>
+<table class="data-table">
+  <thead><tr><th>Département</th><th>Median price</th><th>Annual change</th><th>Sales</th></tr></thead>
+  <tbody>
+  
+  <tr><td><a href="./areas/cher.html">Cher</a></td><td>€1,287/m²</td><td class="down">-1.4%</td><td>2,324</td></tr>
+  
+  <tr><td><a href="./areas/eure-et-loir.html">Eure-et-Loir</a></td><td>€1,950/m²</td><td class="up">+0.2%</td><td>2,844</td></tr>
+  
+  <tr><td><a href="./areas/indre.html">Indre</a></td><td>€1,129/m²</td><td class="up">+0.6%</td><td>1,365</td></tr>
+  
+  <tr><td><a href="./areas/indre-et-loire.html">Indre-et-Loire</a></td><td>€2,430/m²</td><td class="up">+1.9%</td><td>4,106</td></tr>
+  
+  <tr><td><a href="./areas/loir-et-cher.html">Loir-et-Cher</a></td><td>€1,602/m²</td><td class="up">+-0.0%</td><td>2,183</td></tr>
+  
+  <tr><td><a href="./areas/loiret.html">Loiret</a></td><td>€2,000/m²</td><td class="up">+1.8%</td><td>4,385</td></tr>
+  
+  </tbody>
+</table>
+
+<h2>Pays de la Loire (5)</h2>
+<table class="data-table">
+  <thead><tr><th>Département</th><th>Median price</th><th>Annual change</th><th>Sales</th></tr></thead>
+  <tbody>
+  
+  <tr><td><a href="./areas/loire-atlantique.html">Loire-Atlantique</a></td><td>€3,046/m²</td><td class="down">-1.3%</td><td>10,215</td></tr>
+  
+  <tr><td><a href="./areas/maine-et-loire.html">Maine-et-Loire</a></td><td>€2,272/m²</td><td class="down">-0.2%</td><td>5,169</td></tr>
+  
+  <tr><td><a href="./areas/mayenne.html">Mayenne</a></td><td>€1,590/m²</td><td class="down">-1.5%</td><td>2,062</td></tr>
+  
+  <tr><td><a href="./areas/sarthe.html">Sarthe</a></td><td>€1,721/m²</td><td class="up">+3.0%</td><td>4,132</td></tr>
+  
+  <tr><td><a href="./areas/vendee.html">Vendée</a></td><td>€2,463/m²</td><td class="down">-1.2%</td><td>6,083</td></tr>
+  
+  </tbody>
+</table>
+
+<h2>Normandie (5)</h2>
+<table class="data-table">
+  <thead><tr><th>Département</th><th>Median price</th><th>Annual change</th><th>Sales</th></tr></thead>
+  <tbody>
+  
+  <tr><td><a href="./areas/calvados.html">Calvados</a></td><td>€2,813/m²</td><td class="up">+2.1%</td><td>4,684</td></tr>
+  
+  <tr><td><a href="./areas/eure.html">Eure</a></td><td>€2,000/m²</td><td class="up">+1.5%</td><td>3,675</td></tr>
+  
+  <tr><td><a href="./areas/manche.html">Manche</a></td><td>€2,073/m²</td><td class="up">+5.3%</td><td>3,922</td></tr>
+  
+  <tr><td><a href="./areas/orne.html">Orne</a></td><td>€1,391/m²</td><td class="down">-1.8%</td><td>2,026</td></tr>
+  
+  <tr><td><a href="./areas/seine-maritime.html">Seine-Maritime</a></td><td>€2,231/m²</td><td class="up">+1.8%</td><td>8,553</td></tr>
+  
+  </tbody>
+</table>
+
+<h2>Hauts-de-France (5)</h2>
+<table class="data-table">
+  <thead><tr><th>Département</th><th>Median price</th><th>Annual change</th><th>Sales</th></tr></thead>
+  <tbody>
+  
+  <tr><td><a href="./areas/aisne.html">Aisne</a></td><td>€1,340/m²</td><td class="up">+0.1%</td><td>2,503</td></tr>
+  
+  <tr><td><a href="./areas/nord.html">Nord</a></td><td>€2,219/m²</td><td class="up">+1.9%</td><td>15,961</td></tr>
+  
+  <tr><td><a href="./areas/oise.html">Oise</a></td><td>€2,262/m²</td><td class="up">+1.8%</td><td>4,636</td></tr>
+  
+  <tr><td><a href="./areas/pas-de-calais.html">Pas-de-Calais</a></td><td>€1,890/m²</td><td class="up">+4.7%</td><td>7,575</td></tr>
+  
+  <tr><td><a href="./areas/somme.html">Somme</a></td><td>€2,021/m²</td><td class="up">+8.0%</td><td>4,137</td></tr>
+  
+  </tbody>
+</table>
+
+<h2>Bretagne (4)</h2>
+<table class="data-table">
+  <thead><tr><th>Département</th><th>Median price</th><th>Annual change</th><th>Sales</th></tr></thead>
+  <tbody>
+  
+  <tr><td><a href="./areas/cotes-d-armor.html">Côtes-d&#39;Armor</a></td><td>€2,099/m²</td><td class="up">+0.1%</td><td>4,795</td></tr>
+  
+  <tr><td><a href="./areas/finistere.html">Finistère</a></td><td>€2,286/m²</td><td class="up">+4.2%</td><td>5,785</td></tr>
+  
+  <tr><td><a href="./areas/ille-et-vilaine.html">Ille-et-Vilaine</a></td><td>€2,823/m²</td><td class="up">+0.2%</td><td>7,141</td></tr>
+  
+  <tr><td><a href="./areas/morbihan.html">Morbihan</a></td><td>€2,808/m²</td><td class="up">+1.6%</td><td>5,737</td></tr>
+  
+  </tbody>
+</table>
+
+<h2>Corse (2)</h2>
+<table class="data-table">
+  <thead><tr><th>Département</th><th>Median price</th><th>Annual change</th><th>Sales</th></tr></thead>
+  <tbody>
+  
+  <tr><td><a href="./areas/corse-du-sud.html">Corse-du-Sud</a></td><td>€4,301/m²</td><td class="up">+3.1%</td><td>1,057</td></tr>
+  
+  <tr><td><a href="./areas/haute-corse.html">Haute-Corse</a></td><td>€3,307/m²</td><td class="up">+1.0%</td><td>1,238</td></tr>
+  
+  </tbody>
+</table>
+
+<h2>Outre-mer (4)</h2>
+<table class="data-table">
+  <thead><tr><th>Département</th><th>Median price</th><th>Annual change</th><th>Sales</th></tr></thead>
+  <tbody>
+  
+  <tr><td><a href="./areas/guadeloupe.html">Guadeloupe</a></td><td>€3,406/m²</td><td class="up">+7.9%</td><td>888</td></tr>
+  
+  <tr><td><a href="./areas/guyane.html">Guyane</a></td><td>€2,820/m²</td><td class="down">-14.8%</td><td>465</td></tr>
+  
+  <tr><td><a href="./areas/la-reunion.html">La Réunion</a></td><td>€2,978/m²</td><td class="up">+3.3%</td><td>1,742</td></tr>
+  
+  <tr><td><a href="./areas/martinique.html">Martinique</a></td><td>€3,122/m²</td><td class="up">+5.8%</td><td>737</td></tr>
+  
+  </tbody>
+</table>
+
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>&copy; 2026 France Housing Data. French property transaction data from Base DVF (DGFiP), published under the Licence Ouverte / Open Licence 2.0.</p>
+    <nav>
+      <a href="./">Home</a>
+      <a href="./areas.html">All Départements</a>
+      <a href="./rankings/most-undervalued.html">Fair Value</a>
+      <a href="./rankings/most-expensive.html">Rankings</a>
+      <a href="./methodology.html">Methodology</a>
+      <a href="./about.html">About</a>
+      <a href="./contact.html">Contact</a>
+    </nav>
+
+    <p class="disclaimer">
+      Price data: <strong>Base DVF — Demandes de valeurs foncières (DGFiP)</strong>. Used under the
+      <a href="https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licence-Ouverte-v2.0.pdf" target="_blank" rel="noopener">Licence Ouverte / Open Licence 2.0</a>.
+      Income and unemployment data: <strong>INSEE</strong> (Filosofi, Taux de chômage localisé).
+      Rent data: <strong>Carte des loyers</strong> (DGALN / OLAP), also under the Licence Ouverte.
+      This site is independent and not endorsed by the DGFiP or INSEE.<br>
+      Prices are median transaction prices per m² of living area for houses and apartments combined, half-year (S1) compared year on year.
+    </p>
+
+    <p class="footer-attribution">
+      Base DVF — <a href="https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres/" target="_blank" rel="noopener">data.gouv.fr/demandes-de-valeurs-foncieres</a>
+      · Licence — <a href="https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licence-Ouverte-v2.0.pdf" target="_blank" rel="noopener">Licence Ouverte 2.0</a>
+    </p>
+  </div>
+</footer>
+</body>
+</html>

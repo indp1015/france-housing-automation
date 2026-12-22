@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%231a3d5c'/%3E%3Ctext x='50' y='70' font-size='60' text-anchor='middle' fill='white' font-family='Arial,sans-serif' font-weight='bold'%3EF%3C/text%3E%3C/svg%3E">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Methodology — How We Use Base DVF and INSEE Data | France Housing Data</title>
+  <meta name="description" content="How this site processes Base DVF (DGFiP) and INSEE data: sources, filters, the fair-value model, limitations and licensing under the Licence Ouverte 2.0.">
+  
+  <link rel="canonical" href="https://france-housing.dataindp.com/methodology.html">
+  <meta property="og:title" content="Methodology — How We Use Base DVF and INSEE Data | France Housing Data">
+  <meta property="og:description" content="How this site processes Base DVF (DGFiP) and INSEE data: sources, filters, the fair-value model, limitations and licensing under the Licence Ouverte 2.0.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://france-housing.dataindp.com/methodology.html">
+  <meta property="og:site_name" content="France Housing Data">
+  <meta property="og:image" content="https://france-housing.dataindp.com/static/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "France Housing Data",
+  "url": "https://france-housing.dataindp.com",
+  "description": "French house prices by département: median prices per m², annual change, transaction volumes and fair-value valuations from official DVF and INSEE data.",
+  "publisher": {
+    "@type": "Organization",
+    "name": "France Housing Data",
+    "url": "https://france-housing.dataindp.com"
+  }
+}
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+  <link rel="stylesheet" href="./static/style.css?v=20261223a">
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2850461542641038"
+       crossorigin="anonymous"></script>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-RPS0MR3SX5"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-RPS0MR3SX5');
+  </script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container">
+    <div class="header-top">
+      <a href="./" class="logo">France Housing Data</a>
+    </div>
+    <nav>
+      <a href="./">Home</a>
+      <a href="./areas.html">All Départements</a>
+      <a href="./rankings/most-undervalued.html">Fair Value</a>
+      <a href="./rankings/most-expensive.html">Rankings</a>
+      <a href="./methodology.html">Methodology</a>
+      <a href="./about.html">About</a>
+    </nav>
+  </div>
+</header>
+
+<div class="container ad-slot ad-top">
+</div>
+
+<main class="container">
+
+<nav class="breadcrumb"><a href="./">Home</a> › <span>Methodology</span></nav>
+<h1>Methodology</h1>
+<p class="page-meta">Last updated 2026-12-23</p>
+
+<h2>Data sources</h2>
+<p>All price data on this site comes from a single source: <strong>Base DVF — Demandes de valeurs foncières</strong>, the French government's official database of property transactions, compiled by the <strong>DGFiP</strong> (Direction générale des Finances publiques) from notarial deeds and published as open data on data.gouv.fr.</p>
+<p>We download the full DVF files for 2025 and 2026 and process them locally. Prices are compared <strong>half-year on half-year</strong>: the median of the first half of 2026 (S1 2026) against the median of the first half of 2025 (S1 2025). Context data comes from INSEE and the Carte des loyers:</p>
+<ul>
+  <li><strong>Prices &amp; volumes</strong> — Base DVF (DGFiP): transaction values, living areas, property types, locations.</li>
+  <li><strong>Incomes</strong> — INSEE Filosofi 2021: median disposable income per consumption unit (médiane du niveau de vie), département level.</li>
+  <li><strong>Rents</strong> — Carte des loyers (DGALN / OLAP): predicted median rent per m² per month, département level.</li>
+  <li><strong>Unemployment</strong> — INSEE, Taux de chômage localisé trimestriel (2026-Q3), département level.</li>
+</ul>
+<p><strong>Licence notice:</strong> This site uses Base DVF, INSEE and Carte des loyers data, used under the <a href="https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licence-Ouverte-v2.0.pdf" rel="noopener">Licence Ouverte / Open Licence 2.0</a>. This site is independent and is not endorsed by the DGFiP or INSEE.</p>
+
+<h2>How prices are computed</h2>
+<ul>
+  <li><strong>Qualified sales only.</strong> We keep plain sales ("Vente") of apartments and houses with a positive living area ("Surface reelle bati") and a price between €100 and €30,000 per m² — this removes mis-entered records and bulk/land sales.</li>
+  <li><strong>One sale counted once.</strong> A single transaction appears once per (property type, living area) combination, so parcels and dependencies of the same deed don't inflate the count.</li>
+  <li><strong>Median, not mean.</strong> The département figure is the median price per m² of living area — robust to a few unusual properties.</li>
+  <li><strong>Annual change</strong> — the percentage move of the S1 2026 median versus the S1 2025 median.</li>
+  <li><strong>Rankings</strong> — départements ranked by their latest median across all 97 départements with data.</li>
+</ul>
+
+
+<h2>The fair-value model</h2>
+<p>A price alone tells you what a home costs, not whether it is worth it. So alongside the raw medians we estimate what each département <em>should</em> cost given its fundamentals, and report the gap. The model is one cross-sectional regression across 95 départements (départements missing any input — income, rent or unemployment — are shown as N/A):</p>
+<p><code>log(price per m²) = b0 + b1·log(median living standards) + b2·log(predicted rent) + b3·unemployment rate</code></p>
+<p>Fitted coefficients (2026-12-22):</p>
+<ul>
+  <li><strong>b0 (intercept)</strong> = 0.59</li>
+  <li><strong>b1 (income elasticity)</strong> = 0.386 — a 10% rise in local median living standards maps to roughly a 3.9% rise in prices</li>
+  <li><strong>b2 (rent elasticity)</strong> = 1.402 — a 10% rise in local predicted rents maps to roughly a 14.0% rise in prices</li>
+  <li><strong>b3 (unemployment)</strong> = -0.0072 per percentage point of unemployment — weaker local labour markets press prices down</li>
+</ul>
+<p>The model explains <strong>R² = 0.811</strong> of the variation in log prices across départements. Each département's residual — the percentage by which actual prices sit above or below model value — is its <strong>fair value gap</strong>. We call a département <strong>overvalued</strong> when the gap exceeds +15%, <strong>undervalued</strong> below −15%, and <strong>fairly valued</strong> within ±15% of model value.</p>
+<p><strong>Inputs and licensing:</strong> prices from Base DVF (DGFiP); median living standards from INSEE Filosofi 2021; rents from the Carte des loyers (DGALN / OLAP); unemployment from INSEE's quarterly localised unemployment statistics. All are used under the Licence Ouverte / Open Licence 2.0. The fair value gap is a statistical model of département-level averages — not a valuation of any individual property, and not investment advice.</p>
+
+<h2>The market score</h2>
+<p>Each département also gets a 0–100 <strong>market score</strong> — a weighted blend of percentile ranks: gross yield (35%), income-to-price ratio (25%), annual price growth (20%), transaction volume (10%) and unemployment, reversed (10%). Missing inputs re-normalise the weights, and départements with no data at all score a neutral 50. It is a quick comparative signal, not a recommendation.</p>
+
+
+<h2>Geographic coverage</h2>
+<p>We publish pages for each <strong>département</strong> in metropolitan France (including Corsica's 2A and 2B) and the overseas départements covered by the data — 97 départements with DVF data in S1 2026. Base DVF's standard extract does not cover <strong>Moselle (57)</strong>, which retains its historic livre foncier, and <strong>Mayotte (976)</strong> is absent from the current file; both are therefore omitted.</p>
+
+<h2>Known limitations</h2>
+<ul>
+  <li><strong>Half-year, not monthly.</strong> Medians are computed over January–June of each year, so the "annual change" is S1 2026 vs S1 2025 — steadier than a single month, but it can't show within-year turning points.</li>
+  <li><strong>Publication lag.</strong> DVF files are published with a lag of several months as deeds are registered; the S1 2026 file used here already contains most first-half transactions, but late registrations can still shift medians slightly.</li>
+  <li><strong>Mix effects.</strong> A half-year median moves when the <em>mix</em> of properties sold changes (more Paris flats, fewer farmhouses), not only when like-for-like prices move. Small départements are more exposed.</li>
+  <li><strong>Income data is from 2021.</strong> Filosofi 2021 is the latest full département-level release; it is a level anchor for the model, not a current-year signal.</li>
+  <li><strong>Rents are model predictions.</strong> Carte des loyers gives predicted rents ("loyer prédit") from observed listings; they are indicators, not measured lease data.</li>
+  <li><strong>Medians, not valuations.</strong> The figures describe the market, not any individual property.</li>
+</ul>
+
+<h2>How we keep it current</h2>
+<p>The pipeline re-downloads the latest DVF full files and regenerates every page, so rankings, trends and narratives stay in step with the official releases. When a new S1 or full-year file appears, the comparison base moves with it.</p>
+
+<h2>Privacy and analytics</h2>
+<p>This site uses Google Analytics (standard gtag.js) and serves Google AdSense advertising. See our <a href="./privacy.html">privacy page</a>. We set no first-party cookies beyond what those services use.</p>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>&copy; 2026 France Housing Data. French property transaction data from Base DVF (DGFiP), published under the Licence Ouverte / Open Licence 2.0.</p>
+    <nav>
+      <a href="./">Home</a>
+      <a href="./areas.html">All Départements</a>
+      <a href="./rankings/most-undervalued.html">Fair Value</a>
+      <a href="./rankings/most-expensive.html">Rankings</a>
+      <a href="./methodology.html">Methodology</a>
+      <a href="./about.html">About</a>
+      <a href="./contact.html">Contact</a>
+    </nav>
+
+    <p class="disclaimer">
+      Price data: <strong>Base DVF — Demandes de valeurs foncières (DGFiP)</strong>. Used under the
+      <a href="https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licence-Ouverte-v2.0.pdf" target="_blank" rel="noopener">Licence Ouverte / Open Licence 2.0</a>.
+      Income and unemployment data: <strong>INSEE</strong> (Filosofi, Taux de chômage localisé).
+      Rent data: <strong>Carte des loyers</strong> (DGALN / OLAP), also under the Licence Ouverte.
+      This site is independent and not endorsed by the DGFiP or INSEE.<br>
+      Prices are median transaction prices per m² of living area for houses and apartments combined, half-year (S1) compared year on year.
+    </p>
+
+    <p class="footer-attribution">
+      Base DVF — <a href="https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres/" target="_blank" rel="noopener">data.gouv.fr/demandes-de-valeurs-foncieres</a>
+      · Licence — <a href="https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licence-Ouverte-v2.0.pdf" target="_blank" rel="noopener">Licence Ouverte 2.0</a>
+    </p>
+  </div>
+</footer>
+</body>
+</html>

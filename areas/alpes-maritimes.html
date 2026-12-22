@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%231a3d5c'/%3E%3Ctext x='50' y='70' font-size='60' text-anchor='middle' fill='white' font-family='Arial,sans-serif' font-weight='bold'%3EF%3C/text%3E%3C/svg%3E">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alpes-Maritimes House Prices — Median €/m², Trends &amp; Fair Value | France Housing Data</title>
+  <meta name="description" content="House prices in Alpes-Maritimes (département 06): the latest Base DVF data, S1 2026. See median price per m², annual change, transaction volumes and how Alpes-Maritimes compares with the rest of France.">
+  
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://france-housing.dataindp.com/"},
+    {"@type": "ListItem", "position": 2, "name": "Provence-Alpes-Côte d&#39;Azur", "item": "https://france-housing.dataindp.com/areas.html"},
+    {"@type": "ListItem", "position": 3, "name": "Alpes-Maritimes"}
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "What is the median house price in Alpes-Maritimes?",
+     "acceptedAnswer": {"@type": "Answer", "text": "The median transaction price in Alpes-Maritimes was €5,107/m² of living area in S1 2026, based on 13,014 qualified sales in Base DVF (DGFiP). Annual change versus S1 2025 was +3.0%."}},
+    {"@type": "Question", "name": "Are house prices rising or falling in Alpes-Maritimes?",
+     "acceptedAnswer": {"@type": "Answer", "text": "In S1 2026, prices in Alpes-Maritimes were +3.0% compared with S1 2025 (rising at a 3.0% annual rate)."}},
+    {"@type": "Question", "name": "How does Alpes-Maritimes compare with the French average house price?",
+     "acceptedAnswer": {"@type": "Answer", "text": "At €5,107/m², Alpes-Maritimes is 66.2% above the national average of €3,073/m². It ranks 95 of 97 départements by median price."}},
+    {"@type": "Question", "name": "Is Alpes-Maritimes overvalued or undervalued?",
+     "acceptedAnswer": {"@type": "Answer", "text": "Prices in Alpes-Maritimes sit +45.9% above the level the model implies — on incomes, rents and unemployment alone, Alpes-Maritimes looks 45.9% more expensive than its fundamentals justify."}},
+    {"@type": "Question", "name": "Where does the Alpes-Maritimes price data come from?",
+     "acceptedAnswer": {"@type": "Answer", "text": "From Base DVF (Demandes de valeurs foncières), the French government's official transaction database compiled by the DGFiP and published under the Licence Ouverte 2.0."}}
+  ]
+}
+</script>
+
+  <link rel="canonical" href="https://france-housing.dataindp.com/areas/alpes-maritimes.html">
+  <meta property="og:title" content="Alpes-Maritimes House Prices — Median €/m², Trends &amp; Fair Value | France Housing Data">
+  <meta property="og:description" content="House prices in Alpes-Maritimes (département 06): the latest Base DVF data, S1 2026. See median price per m², annual change, transaction volumes and how Alpes-Maritimes compares with the rest of France.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://france-housing.dataindp.com/areas/alpes-maritimes.html">
+  <meta property="og:site_name" content="France Housing Data">
+  <meta property="og:image" content="https://france-housing.dataindp.com/static/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "France Housing Data",
+  "url": "https://france-housing.dataindp.com",
+  "description": "French house prices by département: median prices per m², annual change, transaction volumes and fair-value valuations from official DVF and INSEE data.",
+  "publisher": {
+    "@type": "Organization",
+    "name": "France Housing Data",
+    "url": "https://france-housing.dataindp.com"
+  }
+}
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+  <link rel="stylesheet" href="../static/style.css?v=20261223a">
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2850461542641038"
+       crossorigin="anonymous"></script>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-RPS0MR3SX5"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-RPS0MR3SX5');
+  </script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container">
+    <div class="header-top">
+      <a href="../" class="logo">France Housing Data</a>
+    </div>
+    <nav>
+      <a href="../">Home</a>
+      <a href="../areas.html">All Départements</a>
+      <a href="../rankings/most-undervalued.html">Fair Value</a>
+      <a href="../rankings/most-expensive.html">Rankings</a>
+      <a href="../methodology.html">Methodology</a>
+      <a href="../about.html">About</a>
+    </nav>
+  </div>
+</header>
+
+<div class="container ad-slot ad-top">
+</div>
+
+<main class="container">
+
+<nav class="breadcrumb"><a href="../">Home</a> › <a href="../areas.html">Provence-Alpes-Côte d&#39;Azur</a> › <span>Alpes-Maritimes</span></nav>
+
+<article>
+<h1>Alpes-Maritimes House Prices <span class="dept-code">(département 06)</span></h1>
+<p class="page-meta">Base DVF (DGFiP) · updated S1 2026</p>
+
+<section class="stat-cards">
+  <div class="stat-card"><div class="stat-label">Median price</div><div class="stat-value">€5,107/m²</div><div class="stat-sub">S1 2026</div></div>
+  <div class="stat-card"><div class="stat-label">Annual change</div><div class="stat-value up">+3.0%</div><div class="stat-sub">vs S1 2025</div></div>
+  <div class="stat-card"><div class="stat-label">Transactions</div><div class="stat-value">13,014</div><div class="stat-sub">qualified sales, S1 2026</div></div>
+  <div class="stat-card"><div class="stat-label">Price rank</div><div class="stat-value">95</div><div class="stat-sub">of 97 départements</div></div>
+</section>
+
+<section class="verdict-block verdict-over">
+  <h2>The Data Verdict: is Alpes-Maritimes fairly priced?</h2>
+  <div class="verdict-banner">
+    <span class="verdict-badge verdict-over">Overvalued</span>
+    <span class="verdict-fv">Fair value gap: <strong>+45.9%</strong></span>
+  </div>
+  <p>Prices in Alpes-Maritimes sit +45.9% above the level the model implies — on incomes, rents and unemployment alone, Alpes-Maritimes looks <strong>45.9% more expensive</strong> than its fundamentals justify.</p>
+  <div class="stat-cards">
+    <div class="stat-card"><div class="stat-label">Median rent</div><div class="stat-value">N/A</div><div class="stat-sub">per m²/month, Carte des loyers</div></div>
+    <div class="stat-card"><div class="stat-label">Gross yield</div><div class="stat-value">3.2%</div><div class="stat-sub">rent ÷ price, per m²</div></div>
+    <div class="stat-card"><div class="stat-label">Price-to-income</div><div class="stat-value">0.2×</div><div class="stat-sub">price ÷ median income (m² basis)</div></div>
+    <div class="stat-card"><div class="stat-label">Market score</div><div class="stat-value">33 / 100</div><div class="stat-sub">yield·income·growth blend</div></div>
+  </div>
+  <p class="chart-note">Fair value is estimated from a cross-sectional regression of log prices on median living standards (INSEE Filosofi), predicted rents (Carte des loyers) and the local unemployment rate (INSEE), across French départements. Positive gaps mean prices run ahead of fundamentals. Full formula, coefficients and R² on the <a href="../methodology.html">methodology page</a>.</p>
+</section>
+
+<h2>Alpes-Maritimes price comparison, S1 2025 vs S1 2026</h2>
+<p>Median transaction price per m² of living area, houses and apartments combined:</p>
+<div class="chart-wrapper">
+  <svg viewBox="0 0 760 150" width="100%" role="img" aria-label="Median price per m2, S1 2025 versus S1 2026" xmlns="http://www.w3.org/2000/svg"><rect x="0" y="0" width="760" height="150" fill="#f8fafc" rx="6"/><text x="12" y="47" font-size="13" fill="#64748b">S1 2025</text><rect x="110" y="32" width="481.0" height="26" fill="#94a3b8" rx="4"/><text x="593.0" y="50" font-size="13" fill="#1a3d5c">€4,956/m²</text><text x="12" y="103" font-size="13" fill="#64748b">S1 2026</text><rect x="110" y="88" width="495.7" height="26" fill="#1a3d5c" rx="4"/><text x="607.7" y="106" font-size="13" fill="#1a3d5c">€5,107/m²</text></svg>
+</div>
+<p class="chart-note">Source: Base DVF (DGFiP). Medians of qualified sales (Vente, houses and apartments), Licence Ouverte 2.0.</p>
+
+<h2>What's happening in the Alpes-Maritimes housing market</h2>
+The median transaction price in Alpes-Maritimes was <strong>€5,107/m²</strong> of living area in S1 2026, based on 13,014 qualified sales recorded in Base DVF — rising at a 3.0% annual rate versus S1 2025. In S1 2025 the median was €4,956/m² (12,460 sales).
+Prices in Alpes-Maritimes have been rising at a 3.0% annual rate. That half-year-on-half-year move describes a <strong>stable</strong> market. Medians are robust to one-off sales, but half-year figures for small départements can still swing with the mix of properties sold.
+At €5,107/m², Alpes-Maritimes is 66.2% above the national average of €3,073/m². It ranks 95 of 97 départements by median price.
+
+<h3>Key metrics for Alpes-Maritimes</h3>
+<table class="data-table">
+  <thead><tr><th>Indicator</th><th>Value</th><th>Source</th></tr></thead>
+  <tbody>
+  <tr><td>Median price, S1 2026</td><td>€5,107/m²</td><td>Base DVF</td></tr>
+  <tr><td>Median price, S1 2025</td><td>€4,956/m²</td><td>Base DVF</td></tr>
+  <tr><td>Annual change</td><td class="up">+3.0%</td><td>Base DVF</td></tr>
+  <tr><td>Qualified sales</td><td>13,014</td><td>Base DVF</td></tr>
+  <tr><td>Median rent</td><td>N/A</td><td>Carte des loyers</td></tr>
+  <tr><td>Gross yield</td><td>3.2%</td><td>computed</td></tr>
+  <tr><td>Median living standards</td><td>N/A</td><td>INSEE Filosofi 2021</td></tr>
+  <tr><td>Unemployment rate</td><td>7.3%</td><td>INSEE, 2026-Q3</td></tr>
+  </tbody>
+</table>
+
+<h3>Sales volumes in Alpes-Maritimes</h3>
+In S1 2026, Alpes-Maritimes recorded about <strong>13,014 qualified sales</strong> in Base DVF (houses and apartments combined). DVF transactions are added continuously as notarial deeds are registered, so figures for the most recent months keep growing.
+<p class="chart-note">Counts include houses and apartments with a valid price and living area. "Vente en l'état futur d'achèvement" (off-plan) sales are excluded.</p>
+
+<h3>How Alpes-Maritimes compares</h3>
+<ul>
+  <li><strong>Versus France:</strong> 66.2% above the national average of €3,073/m².</li>
+  <li><strong>Versus Provence-Alpes-Côte d&#39;Azur:</strong> 24.6% above the Provence-Alpes-Côte d&#39;Azur average of €4,097/m².</li>
+  <li><strong>Price rank:</strong> 95 of 97 départements with DVF data.</li>
+  <li><strong>Market phase:</strong> stable — based on the S1 2025 → S1 2026 median move.</li>
+</ul>
+
+<h2>Frequently asked questions about Alpes-Maritimes house prices</h2>
+<div class="faq">
+  <h3>What is the median house price in Alpes-Maritimes?</h3>
+  <p>The median transaction price in Alpes-Maritimes was <strong>€5,107/m²</strong> of living area in S1 2026, based on 13,014 qualified sales in Base DVF (DGFiP). Annual change versus S1 2025 was +3.0%.</p>
+  <h3>Are house prices rising or falling in Alpes-Maritimes?</h3>
+  <p>In S1 2026, prices were +3.0% compared with S1 2025 (rising at a 3.0% annual rate). The previous half-year median was €4,956/m² from 12,460 sales.</p>
+  <h3>How does Alpes-Maritimes compare with the French average?</h3>
+  <p>At €5,107/m², Alpes-Maritimes is 66.2% above the national average of €3,073/m².</p>
+  <h3>Is Alpes-Maritimes overvalued or undervalued?</h3>
+  <p>Prices in Alpes-Maritimes sit +45.9% above the level the model implies — on incomes, rents and unemployment alone, Alpes-Maritimes looks <strong>45.9% more expensive</strong> than its fundamentals justify.</p>
+  <h3>Where does this data come from?</h3>
+  <p>From Base DVF (Demandes de valeurs foncières), the French government's official transaction database compiled by the DGFiP from notarial deeds, published as open data under the Licence Ouverte 2.0. Income and unemployment context comes from INSEE. See our <a href="../methodology.html">methodology page</a> for details.</p>
+</div>
+
+<h2>Explore more départements</h2>
+<p>More départements in Provence-Alpes-Côte d&#39;Azur with DVF data:</p>
+<ul class="link-list">
+
+  <li><a href="../areas/var.html">Var house prices</a> — €4,133/m² (+2.0%)</li>
+
+  <li><a href="../areas/bouches-du-rhone.html">Bouches-du-Rhône house prices</a> — €3,779/m² (+2.6%)</li>
+
+  <li><a href="../areas/hautes-alpes.html">Hautes-Alpes house prices</a> — €2,999/m² (+0.5%)</li>
+
+  <li><a href="../areas/vaucluse.html">Vaucluse house prices</a> — €2,791/m² (+0.5%)</li>
+
+  <li><a href="../areas/alpes-de-haute-provence.html">Alpes-de-Haute-Provence house prices</a> — €2,500/m² (+2.3%)</li>
+
+</ul>
+</article>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>&copy; 2026 France Housing Data. French property transaction data from Base DVF (DGFiP), published under the Licence Ouverte / Open Licence 2.0.</p>
+    <nav>
+      <a href="../">Home</a>
+      <a href="../areas.html">All Départements</a>
+      <a href="../rankings/most-undervalued.html">Fair Value</a>
+      <a href="../rankings/most-expensive.html">Rankings</a>
+      <a href="../methodology.html">Methodology</a>
+      <a href="../about.html">About</a>
+      <a href="../contact.html">Contact</a>
+    </nav>
+
+    <p class="disclaimer">
+      Price data: <strong>Base DVF — Demandes de valeurs foncières (DGFiP)</strong>. Used under the
+      <a href="https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licence-Ouverte-v2.0.pdf" target="_blank" rel="noopener">Licence Ouverte / Open Licence 2.0</a>.
+      Income and unemployment data: <strong>INSEE</strong> (Filosofi, Taux de chômage localisé).
+      Rent data: <strong>Carte des loyers</strong> (DGALN / OLAP), also under the Licence Ouverte.
+      This site is independent and not endorsed by the DGFiP or INSEE.<br>
+      Prices are median transaction prices per m² of living area for houses and apartments combined, half-year (S1) compared year on year.
+    </p>
+
+    <p class="footer-attribution">
+      Base DVF — <a href="https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres/" target="_blank" rel="noopener">data.gouv.fr/demandes-de-valeurs-foncieres</a>
+      · Licence — <a href="https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licence-Ouverte-v2.0.pdf" target="_blank" rel="noopener">Licence Ouverte 2.0</a>
+    </p>
+  </div>
+</footer>
+</body>
+</html>
