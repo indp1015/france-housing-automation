@@ -26,6 +26,10 @@
 
   <url><loc>https://france-housing.dataindp.com/rankings/fastest-growing.html</loc><changefreq>weekly</changefreq></url>
 
+  <url><loc>https://france-housing.dataindp.com/rankings/fastest-declining.html</loc><changefreq>weekly</changefreq></url>
+
+  <url><loc>https://france-housing.dataindp.com/population-momentum.html</loc><changefreq>weekly</changefreq></url>
+
   <url><loc>https://france-housing.dataindp.com/methodology.html</loc><changefreq>weekly</changefreq></url>
 
   <url><loc>https://france-housing.dataindp.com/about.html</loc><changefreq>weekly</changefreq></url>

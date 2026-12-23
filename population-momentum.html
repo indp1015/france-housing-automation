@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%231a3d5c'/%3E%3Ctext x='50' y='70' font-size='60' text-anchor='middle' fill='white' font-family='Arial,sans-serif' font-weight='bold'%3EF%3C/text%3E%3C/svg%3E">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Population × price momentum — where inflow and rising prices align | France Housing Data</title>
+  <meta name="description" content="Every French département mapped by recent census population change (2017–2023) against the latest annual price change: inflow confirmed, value window, momentum without people, structural decline.">
+  
+  <link rel="canonical" href="https://france-housing.dataindp.com/population-momentum.html">
+  <meta property="og:title" content="Population × price momentum — where inflow and rising prices align | France Housing Data">
+  <meta property="og:description" content="Every French département mapped by recent census population change (2017–2023) against the latest annual price change: inflow confirmed, value window, momentum without people, structural decline.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://france-housing.dataindp.com/population-momentum.html">
+  <meta property="og:site_name" content="France Housing Data">
+  <meta property="og:image" content="https://france-housing.dataindp.com/static/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "France Housing Data",
+  "url": "https://france-housing.dataindp.com",
+  "description": "French house prices by département: median prices per m², annual change, transaction volumes and fair-value valuations from official DVF and INSEE data.",
+  "publisher": {
+    "@type": "Organization",
+    "name": "France Housing Data",
+    "url": "https://france-housing.dataindp.com"
+  }
+}
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+  <link rel="stylesheet" href="./static/style.css?v=20261223a">
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2850461542641038"
+       crossorigin="anonymous"></script>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-RPS0MR3SX5"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-RPS0MR3SX5');
+  </script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container">
+    <div class="header-top">
+      <a href="./" class="logo">France Housing Data</a>
+    </div>
+    <nav>
+      <a href="./">Home</a>
+      <a href="./areas.html">All Départements</a>
+      <a href="./rankings/most-undervalued.html">Fair Value</a>
+      <a href="./rankings/best-market-score.html">Market Score</a>
+      <a href="./rankings/most-expensive.html">Rankings</a>
+      <a href="./methodology.html">Methodology</a>
+      <a href="./about.html">About</a>
+    </nav>
+  </div>
+</header>
+
+<div class="container ad-slot ad-top">
+</div>
+
+<main class="container">
+
+<nav class="breadcrumb"><a href="./">Home</a> › <span>Analysis</span></nav>
+<h1>Population × price momentum</h1>
+<p class="page-meta">INSEE census 2017 → 2023 × Base DVF annual change · S1 2026 · 97 départements matched</p>
+<p>Two forces decide whether a housing market has legs: <strong>whether people are actually arriving</strong> (population change between the 2017 and 2023 censuses, INSEE) and <strong>what prices are doing right now</strong> (latest half-year-on-half-year change, Base DVF). Plotting all départements with both figures on one plane sorts them into four quadrants — and the quadrant a département sits in says a lot about whether its price move is backed by demand.</p>
+<svg viewBox="0 0 760 480" width="760" height="480" role="img" aria-label="Scatter plot of population change against price change" xmlns="http://www.w3.org/2000/svg" class="quadrant-svg"><rect x="56" y="56" width="648" height="368" fill="none" stroke="#d0d7de"/><line x1="271.9" y1="56" x2="271.9" y2="424" stroke="#8c959f" stroke-dasharray="4 4"/><line x1="56" y1="226.0" x2="704" y2="226.0" stroke="#8c959f" stroke-dasharray="4 4"/><text x="696" y="74" text-anchor="end" font-size="12" fill="#1a7f37">Inflow confirmed</text><text x="64" y="74" text-anchor="start" font-size="12" fill="#9a6700">Value window</text><text x="696" y="416" text-anchor="end" font-size="12" fill="#cf222e">Momentum without people</text><text x="64" y="416" text-anchor="start" font-size="12" fill="#6e7781">Structural decline</text><circle cx="502.1" cy="210.8" r="4.5" fill="#1a7f37" fill-opacity="0.75"><title>Ain — population +5.6%, prices +1.3% over the year</title></circle><circle cx="185.9" cy="224.8" r="4.5" fill="#cf222e" fill-opacity="0.75"><title>Aisne — population -2.1%, prices +0.1% over the year</title></circle><circle cx="214.7" cy="195.7" r="4.5" fill="#cf222e" fill-opacity="0.75"><title>Allier — population -1.4%, prices +2.6% over the year</title></circle><circle cx="376.1" cy="199.2" r="4.5" fill="#1a7f37" fill-opacity="0.75"><title>Alpes-de-Haute-Provence — population +2.5%, prices +2.3% over the year</title></circle><circle cx="335.7" cy="220.2" r="4.5" fill="#1a7f37" fill-opacity="0.75"><title>Hautes-Alpes — population +1.6%, prices +0.5% over the year</title></circle><circle cx="443.2" cy="191.0" r="4.5" fill="#1a7f37" fill-opacity="0.75"><title>Alpes-Maritimes — population +4.2%, prices +3.0% over the year</title></circle><circle cx="379.8" cy="185.2" r="4.5" fill="#1a7f37" fill-opacity="0.75"><title>Ardèche — population +2.6%, prices +3.5% over the year</title></circle><circle cx="156.3" cy="184.0" r="4.5" fill="#cf222e" fill-opacity="0.75"><title>Ardennes — population -2.8%, prices +3.6% over the year</title></circle><circle cx="341.1" cy="213.2" r="4.5" fill="#1a7f37" fill-opacity="0.75"><title>Ariège — population +1.7%, prices +1.1% over the year</title></circle><circle cx="277.7" cy="244.7" r="4.5" fill="#9a6700" fill-opacity="0.75"><title>Aube — population +0.1%, prices -1.6% over the year</title></circle><circle cx="376.5" cy="217.8" r="4.5" fill="#1a7f37" fill-opacity="0.75"><title>Aude — population +2.5%, prices +0.7% over the year</title></circle><circle cx="277.7" cy="268.0" r="4.5" fill="#9a6700" fill-opacity="0.75"><title>Aveyron — population +0.1%, prices -3.6% over the year</title></circle><circle cx="401.2" cy="195.7" r="4.5" fill="#1a7f37" fill-opacity="0.75"><title>Bouches-du-Rhône — population +3.1%, prices +2.6% over the year</title></circle><circle cx="363.3" cy="201.5" r="4.5" fill="#1a7f37" fill-opacity="0.75"><title>Calvados — population +2.2%, prices +2.1% over the year</title></circle><circle cx="245.2" cy="266.8" r="4.5" fill="#6e7781" fill-opacity="0.75"><title>Cantal — population -0.7%, prices -3.5% over the year</title></circle><circle cx="276.1" cy="227.2" r="4.5" fill="#9a6700" fill-opacity="0.75"><title>Charente — population +0.1%, prices -0.1% over the year</title></circle><circle cx="450.6" cy="235.3" r="4.5" fill="#9a6700" fill-opacity="0.75"><title>Charente-Maritime — population +4.3%, prices -0.8% over the year</title></circle><circle cx="196.2" cy="242.3" r="4.5" fill="#6e7781" fill-opacity="0.75"><title>Cher — population -1.8%, prices -1.4% over the year</title></circle><circle cx="261.2" cy="222.5" r="4.5" fill="#cf222e" fill-opacity="0.75"><title>Corrèze — population -0.3%, prices +0.3% over the year</title></circle><circle cx="320.5" cy="241.2" r="4.5" fill="#9a6700" fill-opacity="0.75"><title>Côte-d&#x27;Or — population +1.2%, prices -1.3% over the year</title></circle><circle cx="361.7" cy="224.8" r="4.5" fill="#1a7f37" fill-opacity="0.75"><title>Côtes-d&#x27;Armor — population +2.2%, prices +0.1% over the year</title></circle><circle cx="164.1" cy="217.8" r="4.5" fill="#cf222e" fill-opacity="0.75"><title>Creuse — population -2.6%, prices +0.7% over the year</title></circle><circle cx="311.9" cy="237.7" r="4.5" fill="#9a6700" fill-opacity="0.75"><title>Dordogne — population +1.0%, prices -1.0% over the year</title></circle><circle cx="333.7" cy="221.3" r="4.5" fill="#1a7f37" fill-opacity="0.75"><title>Doubs — population +1.5%, prices +0.4% over the year</title></circle><circle cx="373.6" cy="209.7" r="4.5" fill="#1a7f37" fill-opacity="0.75"><title>Drôme — population +2.5%, prices +1.4% over the year</title></circle><circle cx="277.7" cy="208.5" r="4.5" fill="#1a7f37" fill-opacity="0.75"><title>Eure — population +0.1%, prices +1.5% over the year</title></circle><circle cx="271.1" cy="223.7" r="4.5" fill="#cf222e" fill-opacity="0.75"><title>Eure-et-Loir — population -0.0%, prices +0.2% over the year</title></circle><circle cx="382.7" cy="177.0" r="4.5" fill="#1a7f37" fill-opacity="0.75"><title>Finistère — population +2.7%, prices +4.2% over the year</title></circle><circle cx="561.3" cy="189.8" r="4.5" fill="#1a7f37" fill-opacity="0.75"><title>Corse-du-Sud — population +7.0%, prices +3.1% over the year</title></circle><circle cx="491.8" cy="214.3" r="4.5" fill="#1a7f37" fill-opacity="0.75"><title>Haute-Corse — population +5.3%, prices +1.0% over the year</title></circle><circle cx="420.1" cy="224.8" r="4.5" fill="#1a7f37" fill-opacity="0.75"><title>Gard — population +3.6%, prices +0.1% over the year</title></circle><circle cx="600.4" cy="226.0" r="4.5" fill="#1a7f37" fill-opacity="0.75"><title>Haute-Garonne — population +8.0%, prices +0.0% over the year</title></circle><circle cx="305.3" cy="231.8" r="4.5" fill="#9a6700" fill-opacity="0.75"><title>Gers — population +0.8%, prices -0.5% over the year</title></circle><circle cx="550.2" cy="254.0" r="4.5" fill="#9a6700" fill-opacity="0.75"><title>Gironde — population +6.8%, prices -2.4% over the year</title></circle><circle cx="579.0" cy="229.5" r="4.5" fill="#9a6700" fill-opacity="0.75"><title>Hérault — population +7.5%, prices -0.3% over the year</title></circle><circle cx="506.6" cy="223.7" r="4.5" fill="#1a7f37" fill-opacity="0.75"><title>Ille-et-Vilaine — population +5.7%, prices +0.2% over the year</title></circle><circle cx="157.9" cy="219.0" r="4.5" fill="#cf222e" fill-opacity="0.75"><title>Indre — population -2.8%, prices +0.6% over the year</title></circle><circle cx="359.2" cy="203.8" r="4.5" fill="#1a7f37" fill-opacity="0.75"><title>Indre-et-Loire — population +2.1%, prices +1.9% over the year</title></circle><circle cx="403.7" cy="229.5" r="4.5" fill="#9a6700" fill-opacity="0.75"><title>Isère — population +3.2%, prices -0.3% over the year</title></circle><circle cx="236.9" cy="185.2" r="4.5" fill="#cf222e" fill-opacity="0.75"><title>Jura — population -0.8%, prices +3.5% over the year</title></circle><circle cx="535.8" cy="244.7" r="4.5" fill="#9a6700" fill-opacity="0.75"><title>Landes — population +6.4%, prices -1.6% over the year</title></circle><circle cx="230.0" cy="226.0" r="4.5" fill="#cf222e" fill-opacity="0.75"><title>Loir-et-Cher — population -1.0%, prices +-0.0% over the year</title></circle><circle cx="332.5" cy="226.0" r="4.5" fill="#1a7f37" fill-opacity="0.75"><title>Loire — population +1.5%, prices +-0.0% over the year</title></circle><circle cx="296.6" cy="234.2" r="4.5" fill="#9a6700" fill-opacity="0.75"><title>Haute-Loire — population +0.6%, prices -0.7% over the year</title></circle><circle cx="545.3" cy="241.2" r="4.5" fill="#9a6700" fill-opacity="0.75"><title>Loire-Atlantique — population +6.6%, prices -1.3% over the year</title></circle><circle cx="351.8" cy="205.0" r="4.5" fill="#1a7f37" fill-opacity="0.75"><title>Loiret — population +1.9%, prices +1.8% over the year</title></circle><circle cx="334.5" cy="242.3" r="4.5" fill="#9a6700" fill-opacity="0.75"><title>Lot — population +1.5%, prices -1.4% over the year</title></circle><circle cx="281.4" cy="214.3" r="4.5" fill="#1a7f37" fill-opacity="0.75"><title>Lot-et-Garonne — population +0.2%, prices +1.0% over the year</title></circle><circle cx="265.8" cy="81.4" r="4.5" fill="#cf222e" fill-opacity="0.75"><title>Lozère — population -0.1%, prices +12.4% over the year</title></circle><circle cx="374.4" cy="228.3" r="4.5" fill="#9a6700" fill-opacity="0.75"><title>Maine-et-Loire — population +2.5%, prices -0.2% over the year</title></circle><circle cx="277.3" cy="164.2" r="4.5" fill="#1a7f37" fill-opacity="0.75"><title>Manche — population +0.1%, prices +5.3% over the year</title></circle><circle cx="230.0" cy="238.8" r="4.5" fill="#6e7781" fill-opacity="0.75"><title>Marne — population -1.0%, prices -1.1% over the year</title></circle><circle cx="100.7" cy="215.5" r="4.5" fill="#cf222e" fill-opacity="0.75"><title>Haute-Marne — population -4.2%, prices +0.9% over the year</title></circle><circle cx="245.6" cy="243.5" r="4.5" fill="#6e7781" fill-opacity="0.75"><title>Mayenne — population -0.6%, prices -1.5% over the year</title></circle><circle cx="264.9" cy="222.5" r="4.5" fill="#cf222e" fill-opacity="0.75"><title>Meurthe-et-Moselle — population -0.2%, prices +0.3% over the year</title></circle><circle cx="120.4" cy="123.4" r="4.5" fill="#cf222e" fill-opacity="0.75"><title>Meuse — population -3.7%, prices +8.8% over the year</title></circle><circle cx="450.2" cy="207.3" r="4.5" fill="#1a7f37" fill-opacity="0.75"><title>Morbihan — population +4.3%, prices +1.6% over the year</title></circle><circle cx="157.5" cy="222.5" r="4.5" fill="#cf222e" fill-opacity="0.75"><title>Nièvre — population -2.8%, prices +0.3% over the year</title></circle><circle cx="289.6" cy="203.8" r="4.5" fill="#1a7f37" fill-opacity="0.75"><title>Nord — population +0.4%, prices +1.9% over the year</title></circle><circle cx="298.7" cy="205.0" r="4.5" fill="#1a7f37" fill-opacity="0.75"><title>Oise — population +0.7%, prices +1.8% over the year</title></circle><circle cx="153.4" cy="247.0" r="4.5" fill="#6e7781" fill-opacity="0.75"><title>Orne — population -2.9%, prices -1.8% over the year</title></circle><circle cx="243.5" cy="171.2" r="4.5" fill="#cf222e" fill-opacity="0.75"><title>Pas-de-Calais — population -0.7%, prices +4.7% over the year</title></circle><circle cx="339.5" cy="219.0" r="4.5" fill="#1a7f37" fill-opacity="0.75"><title>Puy-de-Dôme — population +1.6%, prices +0.6% over the year</title></circle><circle cx="449.8" cy="135.0" r="4.5" fill="#1a7f37" fill-opacity="0.75"><title>Pyrénées-Atlantiques — population +4.3%, prices +7.8% over the year</title></circle><circle cx="322.6" cy="224.8" r="4.5" fill="#1a7f37" fill-opacity="0.75"><title>Hautes-Pyrénées — population +1.2%, prices +0.1% over the year</title></circle><circle cx="466.2" cy="207.3" r="4.5" fill="#1a7f37" fill-opacity="0.75"><title>Pyrénées-Orientales — population +4.7%, prices +1.6% over the year</title></circle><circle cx="431.3" cy="208.5" r="4.5" fill="#1a7f37" fill-opacity="0.75"><title>Rhône — population +3.9%, prices +1.5% over the year</title></circle><circle cx="211.4" cy="272.7" r="4.5" fill="#6e7781" fill-opacity="0.75"><title>Haute-Saône — population -1.5%, prices -4.0% over the year</title></circle><circle cx="247.7" cy="203.8" r="4.5" fill="#cf222e" fill-opacity="0.75"><title>Saône-et-Loire — population -0.6%, prices +1.9% over the year</title></circle><circle cx="273.6" cy="191.0" r="4.5" fill="#1a7f37" fill-opacity="0.75"><title>Sarthe — population +0.0%, prices +3.0% over the year</title></circle><circle cx="434.5" cy="208.5" r="4.5" fill="#1a7f37" fill-opacity="0.75"><title>Savoie — population +4.0%, prices +1.5% over the year</title></circle><circle cx="546.1" cy="221.3" r="4.5" fill="#1a7f37" fill-opacity="0.75"><title>Haute-Savoie — population +6.7%, prices +0.4% over the year</title></circle><circle cx="114.3" cy="207.3" r="4.5" fill="#cf222e" fill-opacity="0.75"><title>Paris — population -3.8%, prices +1.6% over the year</title></circle><circle cx="293.8" cy="205.0" r="4.5" fill="#1a7f37" fill-opacity="0.75"><title>Seine-Maritime — population +0.5%, prices +1.8% over the year</title></circle><circle cx="460.1" cy="214.3" r="4.5" fill="#1a7f37" fill-opacity="0.75"><title>Seine-et-Marne — population +4.6%, prices +1.0% over the year</title></circle><circle cx="406.1" cy="229.5" r="4.5" fill="#9a6700" fill-opacity="0.75"><title>Yvelines — population +3.3%, prices -0.3% over the year</title></circle><circle cx="281.4" cy="245.8" r="4.5" fill="#9a6700" fill-opacity="0.75"><title>Deux-Sèvres — population +0.2%, prices -1.7% over the year</title></circle><circle cx="221.3" cy="132.7" r="4.5" fill="#cf222e" fill-opacity="0.75"><title>Somme — population -1.2%, prices +8.0% over the year</title></circle><circle cx="372.4" cy="210.8" r="4.5" fill="#1a7f37" fill-opacity="0.75"><title>Tarn — population +2.4%, prices +1.3% over the year</title></circle><circle cx="390.9" cy="217.8" r="4.5" fill="#1a7f37" fill-opacity="0.75"><title>Tarn-et-Garonne — population +2.9%, prices +0.7% over the year</title></circle><circle cx="507.4" cy="202.7" r="4.5" fill="#1a7f37" fill-opacity="0.75"><title>Var — population +5.7%, prices +2.0% over the year</title></circle><circle cx="364.6" cy="220.2" r="4.5" fill="#1a7f37" fill-opacity="0.75"><title>Vaucluse — population +2.2%, prices +0.5% over the year</title></circle><circle cx="505.8" cy="240.0" r="4.5" fill="#9a6700" fill-opacity="0.75"><title>Vendée — population +5.7%, prices -1.2% over the year</title></circle><circle cx="290.9" cy="223.7" r="4.5" fill="#1a7f37" fill-opacity="0.75"><title>Vienne — population +0.5%, prices +0.2% over the year</title></circle><circle cx="257.9" cy="243.5" r="4.5" fill="#6e7781" fill-opacity="0.75"><title>Haute-Vienne — population -0.3%, prices -1.5% over the year</title></circle><circle cx="155.0" cy="252.8" r="4.5" fill="#6e7781" fill-opacity="0.75"><title>Vosges — population -2.8%, prices -2.3% over the year</title></circle><circle cx="198.7" cy="241.2" r="4.5" fill="#6e7781" fill-opacity="0.75"><title>Yonne — population -1.8%, prices -1.3% over the year</title></circle><circle cx="203.6" cy="203.8" r="4.5" fill="#cf222e" fill-opacity="0.75"><title>Territoire de Belfort — population -1.7%, prices +1.9% over the year</title></circle><circle cx="406.6" cy="214.3" r="4.5" fill="#1a7f37" fill-opacity="0.75"><title>Essonne — population +3.3%, prices +1.0% over the year</title></circle><circle cx="388.0" cy="219.0" r="4.5" fill="#1a7f37" fill-opacity="0.75"><title>Hauts-de-Seine — population +2.8%, prices +0.6% over the year</title></circle><circle cx="477.8" cy="210.8" r="4.5" fill="#1a7f37" fill-opacity="0.75"><title>Seine-Saint-Denis — population +5.0%, prices +1.3% over the year</title></circle><circle cx="387.6" cy="229.5" r="4.5" fill="#9a6700" fill-opacity="0.75"><title>Val-de-Marne — population +2.8%, prices -0.3% over the year</title></circle><circle cx="449.8" cy="228.3" r="4.5" fill="#9a6700" fill-opacity="0.75"><title>Val-d&#x27;Oise — population +4.3%, prices -0.2% over the year</title></circle><circle cx="207.7" cy="133.9" r="4.5" fill="#cf222e" fill-opacity="0.75"><title>Guadeloupe — population -1.6%, prices +7.9% over the year</title></circle><circle cx="139.8" cy="158.4" r="4.5" fill="#cf222e" fill-opacity="0.75"><title>Martinique — population -3.2%, prices +5.8% over the year</title></circle><circle cx="659.3" cy="398.6" r="4.5" fill="#9a6700" fill-opacity="0.75"><title>Guyane — population +9.4%, prices -14.8% over the year</title></circle><circle cx="445.7" cy="187.5" r="4.5" fill="#1a7f37" fill-opacity="0.75"><title>La Réunion — population +4.2%, prices +3.3% over the year</title></circle></svg>
+<p class="chart-note">Each dot is a département: horizontal axis — population change 2017→2023; vertical axis — latest annual price change per m². Hover a dot for the département's name and figures. Classification uses INSEE DS_RP_SERIE_HISTORIQUE for population and Base DVF medians for prices; départements missing either figure are not plotted. See the <a href="./methodology.html">methodology</a>.</p>
+
+
+
+<h2>Inflow confirmed — population up, prices up</h2>
+<p>Population inflow and price momentum point the same way: demand is showing up in values. Sustained inflow with rising prices marks the départements whose growth the market is pricing in — and possibly already pricing in fully. <strong>46 départements</strong>.</p>
+
+<table class="data-table">
+  <thead><tr><th>#</th><th>Département</th><th>Région</th><th>Pop. change 2017–2023</th><th>Price change</th><th>Median price</th><th>Population 2025</th></tr></thead>
+  <tbody>
+  
+  <tr><td>1</td><td><a href="./areas/pyrenees-atlantiques.html">Pyrénées-Atlantiques</a></td><td>Nouvelle-Aquitaine</td><td class="up">+4.3%</td><td class="up">+7.8%</td><td>€3,196/m²</td><td>717,086</td></tr>
+  
+  <tr><td>2</td><td><a href="./areas/manche.html">Manche</a></td><td>Normandie</td><td class="up">+0.1%</td><td class="up">+5.3%</td><td>€2,073/m²</td><td>499,054</td></tr>
+  
+  <tr><td>3</td><td><a href="./areas/finistere.html">Finistère</a></td><td>Bretagne</td><td class="up">+2.7%</td><td class="up">+4.2%</td><td>€2,286/m²</td><td>943,736</td></tr>
+  
+  <tr><td>4</td><td><a href="./areas/ardeche.html">Ardèche</a></td><td>Auvergne-Rhône-Alpes</td><td class="up">+2.6%</td><td class="up">+3.5%</td><td>€2,174/m²</td><td>335,541</td></tr>
+  
+  <tr><td>5</td><td><a href="./areas/la-reunion.html">La Réunion</a></td><td>Outre-mer</td><td class="up">+4.2%</td><td class="up">+3.3%</td><td>€2,978/m²</td><td>901,673</td></tr>
+  
+  <tr><td>6</td><td><a href="./areas/corse-du-sud.html">Corse-du-Sud</a></td><td>Corse</td><td class="up">+7.0%</td><td class="up">+3.1%</td><td>€4,301/m²</td><td>172,170</td></tr>
+  
+  <tr><td>7</td><td><a href="./areas/alpes-maritimes.html">Alpes-Maritimes</a></td><td>Provence-Alpes-Côte d&#39;Azur</td><td class="up">+4.2%</td><td class="up">+3.0%</td><td>€5,107/m²</td><td>1,149,539</td></tr>
+  
+  <tr><td>8</td><td><a href="./areas/sarthe.html">Sarthe</a></td><td>Pays de la Loire</td><td class="up">+0.0%</td><td class="up">+3.0%</td><td>€1,721/m²</td><td>565,646</td></tr>
+  
+  <tr><td>9</td><td><a href="./areas/bouches-du-rhone.html">Bouches-du-Rhône</a></td><td>Provence-Alpes-Côte d&#39;Azur</td><td class="up">+3.1%</td><td class="up">+2.6%</td><td>€3,779/m²</td><td>2,106,049</td></tr>
+  
+  <tr><td>10</td><td><a href="./areas/alpes-de-haute-provence.html">Alpes-de-Haute-Provence</a></td><td>Provence-Alpes-Côte d&#39;Azur</td><td class="up">+2.5%</td><td class="up">+2.3%</td><td>€2,500/m²</td><td>169,036</td></tr>
+  
+  <tr><td>11</td><td><a href="./areas/calvados.html">Calvados</a></td><td>Normandie</td><td class="up">+2.2%</td><td class="up">+2.1%</td><td>€2,813/m²</td><td>715,125</td></tr>
+  
+  <tr><td>12</td><td><a href="./areas/var.html">Var</a></td><td>Provence-Alpes-Côte d&#39;Azur</td><td class="up">+5.7%</td><td class="up">+2.0%</td><td>€4,133/m²</td><td>1,135,585</td></tr>
+  
+  <tr><td>13</td><td><a href="./areas/indre-et-loire.html">Indre-et-Loire</a></td><td>Centre-Val de Loire</td><td class="up">+2.1%</td><td class="up">+1.9%</td><td>€2,430/m²</td><td>621,399</td></tr>
+  
+  <tr><td>14</td><td><a href="./areas/nord.html">Nord</a></td><td>Hauts-de-France</td><td class="up">+0.4%</td><td class="up">+1.9%</td><td>€2,219/m²</td><td>2,615,137</td></tr>
+  
+  <tr><td>15</td><td><a href="./areas/loiret.html">Loiret</a></td><td>Centre-Val de Loire</td><td class="up">+1.9%</td><td class="up">+1.8%</td><td>€2,000/m²</td><td>698,258</td></tr>
+  
+  <tr><td>16</td><td><a href="./areas/oise.html">Oise</a></td><td>Hauts-de-France</td><td class="up">+0.7%</td><td class="up">+1.8%</td><td>€2,262/m²</td><td>831,662</td></tr>
+  
+  <tr><td>17</td><td><a href="./areas/seine-maritime.html">Seine-Maritime</a></td><td>Normandie</td><td class="up">+0.5%</td><td class="up">+1.8%</td><td>€2,231/m²</td><td>1,266,749</td></tr>
+  
+  <tr><td>18</td><td><a href="./areas/morbihan.html">Morbihan</a></td><td>Bretagne</td><td class="up">+4.3%</td><td class="up">+1.6%</td><td>€2,808/m²</td><td>797,025</td></tr>
+  
+  <tr><td>19</td><td><a href="./areas/pyrenees-orientales.html">Pyrénées-Orientales</a></td><td>Occitanie</td><td class="up">+4.7%</td><td class="up">+1.6%</td><td>€2,594/m²</td><td>503,765</td></tr>
+  
+  <tr><td>20</td><td><a href="./areas/eure.html">Eure</a></td><td>Normandie</td><td class="up">+0.1%</td><td class="up">+1.5%</td><td>€2,000/m²</td><td>604,512</td></tr>
+  
+  <tr><td>21</td><td><a href="./areas/rhone.html">Rhône</a></td><td>Auvergne-Rhône-Alpes</td><td class="up">+3.9%</td><td class="up">+1.5%</td><td>€3,725/m²</td><td>1,927,505</td></tr>
+  
+  <tr><td>22</td><td><a href="./areas/savoie.html">Savoie</a></td><td>Auvergne-Rhône-Alpes</td><td class="up">+4.0%</td><td class="up">+1.5%</td><td>€3,714/m²</td><td>451,423</td></tr>
+  
+  <tr><td>23</td><td><a href="./areas/drome.html">Drôme</a></td><td>Auvergne-Rhône-Alpes</td><td class="up">+2.5%</td><td class="up">+1.4%</td><td>€2,346/m²</td><td>527,026</td></tr>
+  
+  <tr><td>24</td><td><a href="./areas/ain.html">Ain</a></td><td>Auvergne-Rhône-Alpes</td><td class="up">+5.6%</td><td class="up">+1.3%</td><td>€2,672/m²</td><td>692,455</td></tr>
+  
+  <tr><td>25</td><td><a href="./areas/tarn.html">Tarn</a></td><td>Occitanie</td><td class="up">+2.4%</td><td class="up">+1.3%</td><td>€1,809/m²</td><td>401,395</td></tr>
+  
+  <tr><td>26</td><td><a href="./areas/seine-saint-denis.html">Seine-Saint-Denis</a></td><td>Île-de-France</td><td class="up">+5.0%</td><td class="up">+1.3%</td><td>€4,030/m²</td><td>1,736,907</td></tr>
+  
+  <tr><td>27</td><td><a href="./areas/ariege.html">Ariège</a></td><td>Occitanie</td><td class="up">+1.7%</td><td class="up">+1.1%</td><td>€1,591/m²</td><td>156,495</td></tr>
+  
+  <tr><td>28</td><td><a href="./areas/haute-corse.html">Haute-Corse</a></td><td>Corse</td><td class="up">+5.3%</td><td class="up">+1.0%</td><td>€3,307/m²</td><td>189,485</td></tr>
+  
+  <tr><td>29</td><td><a href="./areas/lot-et-garonne.html">Lot-et-Garonne</a></td><td>Nouvelle-Aquitaine</td><td class="up">+0.2%</td><td class="up">+1.0%</td><td>€1,619/m²</td><td>335,162</td></tr>
+  
+  <tr><td>30</td><td><a href="./areas/seine-et-marne.html">Seine-et-Marne</a></td><td>Île-de-France</td><td class="up">+4.6%</td><td class="up">+1.0%</td><td>€3,099/m²</td><td>1,502,077</td></tr>
+  
+  <tr><td>31</td><td><a href="./areas/essonne.html">Essonne</a></td><td>Île-de-France</td><td class="up">+3.3%</td><td class="up">+1.0%</td><td>€3,200/m²</td><td>1,366,536</td></tr>
+  
+  <tr><td>32</td><td><a href="./areas/aude.html">Aude</a></td><td>Occitanie</td><td class="up">+2.5%</td><td class="up">+0.7%</td><td>€2,037/m²</td><td>383,882</td></tr>
+  
+  <tr><td>33</td><td><a href="./areas/tarn-et-garonne.html">Tarn-et-Garonne</a></td><td>Occitanie</td><td class="up">+2.9%</td><td class="up">+0.7%</td><td>€1,897/m²</td><td>269,268</td></tr>
+  
+  <tr><td>34</td><td><a href="./areas/puy-de-dome.html">Puy-de-Dôme</a></td><td>Auvergne-Rhône-Alpes</td><td class="up">+1.6%</td><td class="up">+0.6%</td><td>€2,037/m²</td><td>664,888</td></tr>
+  
+  <tr><td>35</td><td><a href="./areas/hauts-de-seine.html">Hauts-de-Seine</a></td><td>Île-de-France</td><td class="up">+2.8%</td><td class="up">+0.6%</td><td>€6,588/m²</td><td>1,668,675</td></tr>
+  
+  <tr><td>36</td><td><a href="./areas/hautes-alpes.html">Hautes-Alpes</a></td><td>Provence-Alpes-Côte d&#39;Azur</td><td class="up">+1.6%</td><td class="up">+0.5%</td><td>€2,999/m²</td><td>145,606</td></tr>
+  
+  <tr><td>37</td><td><a href="./areas/vaucluse.html">Vaucluse</a></td><td>Provence-Alpes-Côte d&#39;Azur</td><td class="up">+2.2%</td><td class="up">+0.5%</td><td>€2,791/m²</td><td>579,921</td></tr>
+  
+  <tr><td>38</td><td><a href="./areas/doubs.html">Doubs</a></td><td>Bourgogne-Franche-Comté</td><td class="up">+1.5%</td><td class="up">+0.4%</td><td>€2,192/m²</td><td>547,802</td></tr>
+  
+  <tr><td>39</td><td><a href="./areas/haute-savoie.html">Haute-Savoie</a></td><td>Auvergne-Rhône-Alpes</td><td class="up">+6.7%</td><td class="up">+0.4%</td><td>€4,530/m²</td><td>885,791</td></tr>
+  
+  <tr><td>40</td><td><a href="./areas/ille-et-vilaine.html">Ille-et-Vilaine</a></td><td>Bretagne</td><td class="up">+5.7%</td><td class="up">+0.2%</td><td>€2,823/m²</td><td>1,140,182</td></tr>
+  
+  <tr><td>41</td><td><a href="./areas/vienne.html">Vienne</a></td><td>Nouvelle-Aquitaine</td><td class="up">+0.5%</td><td class="up">+0.2%</td><td>€1,642/m²</td><td>437,951</td></tr>
+  
+  <tr><td>42</td><td><a href="./areas/cotes-d-armor.html">Côtes-d&#39;Armor</a></td><td>Bretagne</td><td class="up">+2.2%</td><td class="up">+0.1%</td><td>€2,099/m²</td><td>617,559</td></tr>
+  
+  <tr><td>43</td><td><a href="./areas/gard.html">Gard</a></td><td>Occitanie</td><td class="up">+3.6%</td><td class="up">+0.1%</td><td>€2,587/m²</td><td>777,278</td></tr>
+  
+  <tr><td>44</td><td><a href="./areas/hautes-pyrenees.html">Hautes-Pyrénées</a></td><td>Occitanie</td><td class="up">+1.2%</td><td class="up">+0.1%</td><td>€1,867/m²</td><td>232,491</td></tr>
+  
+  <tr><td>45</td><td><a href="./areas/haute-garonne.html">Haute-Garonne</a></td><td>Occitanie</td><td class="up">+8.0%</td><td class="up">+0.0%</td><td>€2,866/m²</td><td>1,499,933</td></tr>
+  
+  <tr><td>46</td><td><a href="./areas/loire.html">Loire</a></td><td>Auvergne-Rhône-Alpes</td><td class="up">+1.5%</td><td class="up">+-0.0%</td><td>€1,722/m²</td><td>777,253</td></tr>
+  
+  </tbody>
+</table>
+
+
+
+<h2>Value window — population up, prices down</h2>
+<p>People are arriving but prices are pulling back. If the inflow continues, current prices sit below what long-run demand would support — a window worth scrutinising, though a price dip can also signal oversupply. <strong>21 départements</strong>.</p>
+
+<table class="data-table">
+  <thead><tr><th>#</th><th>Département</th><th>Région</th><th>Pop. change 2017–2023</th><th>Price change</th><th>Median price</th><th>Population 2025</th></tr></thead>
+  <tbody>
+  
+  <tr><td>1</td><td><a href="./areas/guyane.html">Guyane</a></td><td>Outre-mer</td><td class="up">+9.4%</td><td class="down">-14.8%</td><td>€2,820/m²</td><td>300,343</td></tr>
+  
+  <tr><td>2</td><td><a href="./areas/aveyron.html">Aveyron</a></td><td>Occitanie</td><td class="up">+0.1%</td><td class="down">-3.6%</td><td>€1,700/m²</td><td>279,080</td></tr>
+  
+  <tr><td>3</td><td><a href="./areas/gironde.html">Gironde</a></td><td>Nouvelle-Aquitaine</td><td class="up">+6.8%</td><td class="down">-2.4%</td><td>€3,333/m²</td><td>1,714,852</td></tr>
+  
+  <tr><td>4</td><td><a href="./areas/deux-sevres.html">Deux-Sèvres</a></td><td>Nouvelle-Aquitaine</td><td class="up">+0.2%</td><td class="down">-1.7%</td><td>€1,458/m²</td><td>375,506</td></tr>
+  
+  <tr><td>5</td><td><a href="./areas/aube.html">Aube</a></td><td>Grand Est</td><td class="up">+0.1%</td><td class="down">-1.6%</td><td>€1,565/m²</td><td>309,046</td></tr>
+  
+  <tr><td>6</td><td><a href="./areas/landes.html">Landes</a></td><td>Nouvelle-Aquitaine</td><td class="up">+6.4%</td><td class="down">-1.6%</td><td>€2,755/m²</td><td>444,983</td></tr>
+  
+  <tr><td>7</td><td><a href="./areas/lot.html">Lot</a></td><td>Occitanie</td><td class="up">+1.5%</td><td class="down">-1.4%</td><td>€1,717/m²</td><td>177,973</td></tr>
+  
+  <tr><td>8</td><td><a href="./areas/cote-d-or.html">Côte-d&#39;Or</a></td><td>Bourgogne-Franche-Comté</td><td class="up">+1.2%</td><td class="down">-1.3%</td><td>€2,378/m²</td><td>540,142</td></tr>
+  
+  <tr><td>9</td><td><a href="./areas/loire-atlantique.html">Loire-Atlantique</a></td><td>Pays de la Loire</td><td class="up">+6.6%</td><td class="down">-1.3%</td><td>€3,046/m²</td><td>1,506,136</td></tr>
+  
+  <tr><td>10</td><td><a href="./areas/vendee.html">Vendée</a></td><td>Pays de la Loire</td><td class="up">+5.7%</td><td class="down">-1.2%</td><td>€2,463/m²</td><td>727,290</td></tr>
+  
+  <tr><td>11</td><td><a href="./areas/dordogne.html">Dordogne</a></td><td>Nouvelle-Aquitaine</td><td class="up">+1.0%</td><td class="down">-1.0%</td><td>€1,690/m²</td><td>421,714</td></tr>
+  
+  <tr><td>12</td><td><a href="./areas/charente-maritime.html">Charente-Maritime</a></td><td>Nouvelle-Aquitaine</td><td class="up">+4.3%</td><td class="down">-0.8%</td><td>€2,826/m²</td><td>681,230</td></tr>
+  
+  <tr><td>13</td><td><a href="./areas/haute-loire.html">Haute-Loire</a></td><td>Auvergne-Rhône-Alpes</td><td class="up">+0.6%</td><td class="down">-0.7%</td><td>€1,543/m²</td><td>229,650</td></tr>
+  
+  <tr><td>14</td><td><a href="./areas/gers.html">Gers</a></td><td>Occitanie</td><td class="up">+0.8%</td><td class="down">-0.5%</td><td>€1,667/m²</td><td>192,688</td></tr>
+  
+  <tr><td>15</td><td><a href="./areas/herault.html">Hérault</a></td><td>Occitanie</td><td class="up">+7.5%</td><td class="down">-0.3%</td><td>€3,256/m²</td><td>1,254,401</td></tr>
+  
+  <tr><td>16</td><td><a href="./areas/isere.html">Isère</a></td><td>Auvergne-Rhône-Alpes</td><td class="up">+3.2%</td><td class="down">-0.3%</td><td>€2,659/m²</td><td>1,312,721</td></tr>
+  
+  <tr><td>17</td><td><a href="./areas/yvelines.html">Yvelines</a></td><td>Île-de-France</td><td class="up">+3.3%</td><td class="down">-0.3%</td><td>€3,852/m²</td><td>1,506,285</td></tr>
+  
+  <tr><td>18</td><td><a href="./areas/val-de-marne.html">Val-de-Marne</a></td><td>Île-de-France</td><td class="up">+2.8%</td><td class="down">-0.3%</td><td>€4,813/m²</td><td>1,445,427</td></tr>
+  
+  <tr><td>19</td><td><a href="./areas/maine-et-loire.html">Maine-et-Loire</a></td><td>Pays de la Loire</td><td class="up">+2.5%</td><td class="down">-0.2%</td><td>€2,272/m²</td><td>842,845</td></tr>
+  
+  <tr><td>20</td><td><a href="./areas/val-d-oise.html">Val-d&#39;Oise</a></td><td>Île-de-France</td><td class="up">+4.3%</td><td class="down">-0.2%</td><td>€3,387/m²</td><td>1,301,592</td></tr>
+  
+  <tr><td>21</td><td><a href="./areas/charente.html">Charente</a></td><td>Nouvelle-Aquitaine</td><td class="up">+0.1%</td><td class="down">-0.1%</td><td>€1,490/m²</td><td>353,198</td></tr>
+  
+  </tbody>
+</table>
+
+
+
+<h2>Momentum without people — population down, prices up</h2>
+<p>Prices are rising while the population shrinks. Momentum without demographic support is the quadrant to treat with most caution: it can reflect scarce supply or speculation, but it lacks the demand base the other quadrants have. <strong>21 départements</strong>.</p>
+
+<table class="data-table">
+  <thead><tr><th>#</th><th>Département</th><th>Région</th><th>Pop. change 2017–2023</th><th>Price change</th><th>Median price</th><th>Population 2025</th></tr></thead>
+  <tbody>
+  
+  <tr><td>1</td><td><a href="./areas/lozere.html">Lozère</a></td><td>Occitanie</td><td class="down">-0.1%</td><td class="up">+12.4%</td><td>€1,767/m²</td><td>76,114</td></tr>
+  
+  <tr><td>2</td><td><a href="./areas/meuse.html">Meuse</a></td><td>Grand Est</td><td class="down">-3.7%</td><td class="up">+8.8%</td><td>€1,236/m²</td><td>178,547</td></tr>
+  
+  <tr><td>3</td><td><a href="./areas/somme.html">Somme</a></td><td>Hauts-de-France</td><td class="down">-1.2%</td><td class="up">+8.0%</td><td>€2,021/m²</td><td>563,386</td></tr>
+  
+  <tr><td>4</td><td><a href="./areas/guadeloupe.html">Guadeloupe</a></td><td>Outre-mer</td><td class="down">-1.6%</td><td class="up">+7.9%</td><td>€3,406/m²</td><td>386,754</td></tr>
+  
+  <tr><td>5</td><td><a href="./areas/martinique.html">Martinique</a></td><td>Outre-mer</td><td class="down">-3.2%</td><td class="up">+5.8%</td><td>€3,122/m²</td><td>359,413</td></tr>
+  
+  <tr><td>6</td><td><a href="./areas/pas-de-calais.html">Pas-de-Calais</a></td><td>Hauts-de-France</td><td class="down">-0.7%</td><td class="up">+4.7%</td><td>€1,890/m²</td><td>1,457,868</td></tr>
+  
+  <tr><td>7</td><td><a href="./areas/ardennes.html">Ardennes</a></td><td>Grand Est</td><td class="down">-2.8%</td><td class="up">+3.6%</td><td>€1,358/m²</td><td>262,033</td></tr>
+  
+  <tr><td>8</td><td><a href="./areas/jura.html">Jura</a></td><td>Bourgogne-Franche-Comté</td><td class="down">-0.8%</td><td class="up">+3.5%</td><td>€1,781/m²</td><td>257,848</td></tr>
+  
+  <tr><td>9</td><td><a href="./areas/allier.html">Allier</a></td><td>Auvergne-Rhône-Alpes</td><td class="down">-1.4%</td><td class="up">+2.6%</td><td>€1,356/m²</td><td>333,181</td></tr>
+  
+  <tr><td>10</td><td><a href="./areas/saone-et-loire.html">Saône-et-Loire</a></td><td>Bourgogne-Franche-Comté</td><td class="down">-0.6%</td><td class="up">+1.9%</td><td>€1,613/m²</td><td>550,023</td></tr>
+  
+  <tr><td>11</td><td><a href="./areas/territoire-de-belfort.html">Territoire de Belfort</a></td><td>Bourgogne-Franche-Comté</td><td class="down">-1.7%</td><td class="up">+1.9%</td><td>€1,611/m²</td><td>140,392</td></tr>
+  
+  <tr><td>12</td><td><a href="./areas/paris.html">Paris</a></td><td>Île-de-France</td><td class="down">-3.8%</td><td class="up">+1.6%</td><td>€9,857/m²</td><td>2,089,752</td></tr>
+  
+  <tr><td>13</td><td><a href="./areas/haute-marne.html">Haute-Marne</a></td><td>Grand Est</td><td class="down">-4.2%</td><td class="up">+0.9%</td><td>€1,058/m²</td><td>165,864</td></tr>
+  
+  <tr><td>14</td><td><a href="./areas/creuse.html">Creuse</a></td><td>Nouvelle-Aquitaine</td><td class="down">-2.6%</td><td class="up">+0.7%</td><td>€925/m²</td><td>114,876</td></tr>
+  
+  <tr><td>15</td><td><a href="./areas/indre.html">Indre</a></td><td>Centre-Val de Loire</td><td class="down">-2.8%</td><td class="up">+0.6%</td><td>€1,129/m²</td><td>213,850</td></tr>
+  
+  <tr><td>16</td><td><a href="./areas/correze.html">Corrèze</a></td><td>Nouvelle-Aquitaine</td><td class="down">-0.3%</td><td class="up">+0.3%</td><td>€1,553/m²</td><td>240,619</td></tr>
+  
+  <tr><td>17</td><td><a href="./areas/meurthe-et-moselle.html">Meurthe-et-Moselle</a></td><td>Grand Est</td><td class="down">-0.2%</td><td class="up">+0.3%</td><td>€1,998/m²</td><td>731,963</td></tr>
+  
+  <tr><td>18</td><td><a href="./areas/nievre.html">Nièvre</a></td><td>Bourgogne-Franche-Comté</td><td class="down">-2.8%</td><td class="up">+0.3%</td><td>€1,084/m²</td><td>199,554</td></tr>
+  
+  <tr><td>19</td><td><a href="./areas/eure-et-loir.html">Eure-et-Loir</a></td><td>Centre-Val de Loire</td><td class="down">-0.0%</td><td class="up">+0.2%</td><td>€1,950/m²</td><td>433,360</td></tr>
+  
+  <tr><td>20</td><td><a href="./areas/aisne.html">Aisne</a></td><td>Hauts-de-France</td><td class="down">-2.1%</td><td class="up">+0.1%</td><td>€1,340/m²</td><td>518,755</td></tr>
+  
+  <tr><td>21</td><td><a href="./areas/loir-et-cher.html">Loir-et-Cher</a></td><td>Centre-Val de Loire</td><td class="down">-1.0%</td><td class="up">+-0.0%</td><td>€1,602/m²</td><td>326,446</td></tr>
+  
+  </tbody>
+</table>
+
+
+
+<h2>Structural decline — population down, prices down</h2>
+<p>Population and prices are both contracting — the rural diagonal&#39;s structural decline. These are the cheapest markets on the site, cheap for a reason: housing is abundant and buyers are few. A turnaround in the recent census column is what to watch for. <strong>9 départements</strong>.</p>
+
+<table class="data-table">
+  <thead><tr><th>#</th><th>Département</th><th>Région</th><th>Pop. change 2017–2023</th><th>Price change</th><th>Median price</th><th>Population 2025</th></tr></thead>
+  <tbody>
+  
+  <tr><td>1</td><td><a href="./areas/haute-saone.html">Haute-Saône</a></td><td>Bourgogne-Franche-Comté</td><td class="down">-1.5%</td><td class="down">-4.0%</td><td>€1,213/m²</td><td>232,380</td></tr>
+  
+  <tr><td>2</td><td><a href="./areas/cantal.html">Cantal</a></td><td>Auvergne-Rhône-Alpes</td><td class="down">-0.7%</td><td class="down">-3.5%</td><td>€1,343/m²</td><td>143,165</td></tr>
+  
+  <tr><td>3</td><td><a href="./areas/vosges.html">Vosges</a></td><td>Grand Est</td><td class="down">-2.8%</td><td class="down">-2.3%</td><td>€1,458/m²</td><td>356,196</td></tr>
+  
+  <tr><td>4</td><td><a href="./areas/orne.html">Orne</a></td><td>Normandie</td><td class="down">-2.9%</td><td class="down">-1.8%</td><td>€1,391/m²</td><td>273,279</td></tr>
+  
+  <tr><td>5</td><td><a href="./areas/mayenne.html">Mayenne</a></td><td>Pays de la Loire</td><td class="down">-0.6%</td><td class="down">-1.5%</td><td>€1,590/m²</td><td>306,714</td></tr>
+  
+  <tr><td>6</td><td><a href="./areas/haute-vienne.html">Haute-Vienne</a></td><td>Nouvelle-Aquitaine</td><td class="down">-0.3%</td><td class="down">-1.5%</td><td>€1,530/m²</td><td>371,438</td></tr>
+  
+  <tr><td>7</td><td><a href="./areas/cher.html">Cher</a></td><td>Centre-Val de Loire</td><td class="down">-1.8%</td><td class="down">-1.4%</td><td>€1,287/m²</td><td>296,769</td></tr>
+  
+  <tr><td>8</td><td><a href="./areas/yonne.html">Yonne</a></td><td>Bourgogne-Franche-Comté</td><td class="down">-1.8%</td><td class="down">-1.3%</td><td>€1,467/m²</td><td>330,351</td></tr>
+  
+  <tr><td>9</td><td><a href="./areas/marne.html">Marne</a></td><td>Grand Est</td><td class="down">-1.0%</td><td class="down">-1.1%</td><td>€2,116/m²</td><td>563,959</td></tr>
+  
+  </tbody>
+</table>
+
+
+
+<h2>How to read this</h2>
+<p>A quadrant is a <strong>description, not a verdict</strong>. "Value window" départements are cheap relative to their inflow only if that inflow persists — a couple of weak censuses can flip them. "Momentum without people" départements are not automatically bubbles: scarce supply, a popular retirement spot or a one-off event can lift prices for years without population growth. Use the quadrant as a first filter, then check the département's own page — census history since 1968, dwelling stock and median-price trend — before drawing conclusions. The <a href="./rankings/fastest-growing.html">fastest-growing</a> and <a href="./rankings/fastest-declining.html">fastest-declining</a> rankings show the long-run (1968→2023) picture that this recent-only view misses.</p>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>&copy; 2026 France Housing Data. French property transaction data from Base DVF (DGFiP), published under the Licence Ouverte / Open Licence 2.0.</p>
+    <nav>
+      <a href="./">Home</a>
+      <a href="./areas.html">All Départements</a>
+      <a href="./rankings/most-undervalued.html">Fair Value</a>
+      <a href="./rankings/best-market-score.html">Market Score</a>
+      <a href="./rankings/most-expensive.html">Rankings</a>
+      <a href="./methodology.html">Methodology</a>
+      <a href="./about.html">About</a>
+      <a href="./contact.html">Contact</a>
+    </nav>
+
+    <p class="disclaimer">
+      Price data: <strong>Base DVF — Demandes de valeurs foncières (DGFiP)</strong>. Used under the
+      <a href="https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licence-Ouverte-v2.0.pdf" target="_blank" rel="noopener">Licence Ouverte / Open Licence 2.0</a>.
+      Income and unemployment data: <strong>INSEE</strong> (Filosofi, Taux de chômage localisé).
+      Rent data: <strong>Carte des loyers</strong> (DGALN / OLAP), also under the Licence Ouverte.
+      EV charger data: <strong>IRVE</strong> consolidation (transport.data.gouv.fr). Life expectancy: <strong>INSEE</strong>.<br>
+      This site is independent and not endorsed by the DGFiP or INSEE.<br>
+      Prices are median transaction prices per m² of living area for houses and apartments combined, half-year (S1) compared year on year.
+    </p>
+
+    <p class="footer-attribution">
+      Base DVF — <a href="https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres/" target="_blank" rel="noopener">data.gouv.fr/demandes-de-valeurs-foncieres</a>
+      · Licence — <a href="https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licence-Ouverte-v2.0.pdf" target="_blank" rel="noopener">Licence Ouverte 2.0</a>
+    </p>
+  </div>
+</footer>
+</body>
+</html>
