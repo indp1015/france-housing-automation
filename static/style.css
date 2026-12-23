@@ -1749,6 +1749,8 @@ h2 { font-size: 1.4em; margin-top: 1.8em; color: #1a3d5c; border-bottom: 2px sol
 .country-card{background:#fff;border:1px solid #e2e8f0;border-radius:10px;padding:14px 18px}
 .country-card h3{margin:0 0 6px;color:#1a3d5c}
 .country-card p{margin:0;font-size:.9rem;color:#475569}
+a.country-card{display:block;text-decoration:none;transition:border-color .15s ease,box-shadow .15s ease}
+a.country-card:hover{border-color:#1a3d5c;box-shadow:0 2px 8px rgba(26,61,92,.12)}
 
 /* ── Fair Value verdict ── */
 .verdict-block{background:#fff;border:1px solid #e2e8f0;border-left:6px solid #64748b;border-radius:12px;padding:20px 24px;margin:26px 0}
