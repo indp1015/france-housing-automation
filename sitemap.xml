@@ -40,6 +40,10 @@
 
   <url><loc>https://france-housing.dataindp.com/terms.html</loc><changefreq>weekly</changefreq></url>
 
+  <url><loc>https://france-housing.dataindp.com/blog/</loc><changefreq>weekly</changefreq></url>
+
+  <url><loc>https://france-housing.dataindp.com/blog/why-we-built-this-site.html</loc><changefreq>weekly</changefreq></url>
+
   <url><loc>https://france-housing.dataindp.com/areas/ain.html</loc><changefreq>weekly</changefreq></url>
 
   <url><loc>https://france-housing.dataindp.com/areas/aisne.html</loc><changefreq>weekly</changefreq></url>

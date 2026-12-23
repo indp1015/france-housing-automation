@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%231a3d5c'/%3E%3Ctext x='50' y='70' font-size='60' text-anchor='middle' fill='white' font-family='Arial,sans-serif' font-weight='bold'%3EF%3C/text%3E%3C/svg%3E">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog — How this site works, data notes and market analysis | France Housing Data</title>
+  <meta name="description" content="The story behind France Housing Data: why we built it, how the fair value model and Market Score work, and what the official French housing data reveals, in plain English.">
+  
+  <link rel="alternate" type="application/rss+xml" title="France Housing Data Blog" href="https://france-housing.dataindp.com/feed.xml">
+  <link rel="canonical" href="https://france-housing.dataindp.com/blog/">
+  <meta property="og:title" content="Blog — How this site works, data notes and market analysis | France Housing Data">
+  <meta property="og:description" content="The story behind France Housing Data: why we built it, how the fair value model and Market Score work, and what the official French housing data reveals, in plain English.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://france-housing.dataindp.com/blog/">
+  <meta property="og:site_name" content="France Housing Data">
+  <meta property="og:image" content="https://france-housing.dataindp.com/static/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "France Housing Data",
+  "url": "https://france-housing.dataindp.com",
+  "description": "French house prices by département: median prices per m², annual change, transaction volumes and fair-value valuations from official DVF and INSEE data.",
+  "publisher": {
+    "@type": "Organization",
+    "name": "France Housing Data",
+    "url": "https://france-housing.dataindp.com"
+  }
+}
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+  <link rel="stylesheet" href="../static/style.css?v=20261223a">
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2850461542641038"
+       crossorigin="anonymous"></script>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-RPS0MR3SX5"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-RPS0MR3SX5');
+  </script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container">
+    <div class="header-top">
+      <a href="../" class="logo">France Housing Data</a>
+    </div>
+    <nav>
+      <a href="../">Home</a>
+      <a href="../areas.html">All Départements</a>
+      <a href="../rankings/most-undervalued.html">Fair Value</a>
+      <a href="../rankings/best-market-score.html">Market Score</a>
+      <a href="../rankings/most-expensive.html">Rankings</a>
+      <a href="../blog/">Blog</a>
+      <a href="../methodology.html">Methodology</a>
+      <a href="../about.html">About</a>
+    </nav>
+  </div>
+</header>
+
+<div class="container ad-slot ad-top">
+</div>
+
+<main class="container">
+
+
+<article class="blog-index">
+<h1>Blog</h1>
+<p class="lead">
+  How this site works and what the official data says: the reasoning behind the
+  fair value model, guides to reading the rankings, and notes from working with
+  Base DVF and INSEE census data.
+</p>
+
+<div class="post-grid">
+  
+  <div class="post-card">
+    <span class="post-category">Inside the Site</span>
+    <h2><a href="../blog/why-we-built-this-site.html">Why We Built France Housing Data</a></h2>
+    <p class="post-description">France publishes some of the best housing data in Europe — and buries it. Here is why we turned Base DVF, INSEE and DPE files into one free, transparent site covering all 97 départements.</p>
+    <p class="post-meta">
+      Published 2026-12-23 · 5 min read
+    </p>
+  </div>
+  
+</div>
+
+
+
+<p class="post-meta">Next in this series: <strong>Is Your Département Overpriced? The Fair Value Map, Explained</strong> — scheduled for Wednesday, 30 December 2026.</p>
+
+</article>
+
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>&copy; 2026 France Housing Data. French property transaction data from Base DVF (DGFiP), published under the Licence Ouverte / Open Licence 2.0.</p>
+    <nav>
+      <a href="../">Home</a>
+      <a href="../areas.html">All Départements</a>
+      <a href="../rankings/most-undervalued.html">Fair Value</a>
+      <a href="../rankings/best-market-score.html">Market Score</a>
+      <a href="../rankings/most-expensive.html">Rankings</a>
+      <a href="../blog/">Blog</a>
+      <a href="../methodology.html">Methodology</a>
+      <a href="../about.html">About</a>
+      <a href="../contact.html">Contact</a>
+    </nav>
+
+    <p class="disclaimer">
+      Price data: <strong>Base DVF — Demandes de valeurs foncières (DGFiP)</strong>. Used under the
+      <a href="https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licence-Ouverte-v2.0.pdf" target="_blank" rel="noopener">Licence Ouverte / Open Licence 2.0</a>.
+      Income and unemployment data: <strong>INSEE</strong> (Filosofi, Taux de chômage localisé).
+      Rent data: <strong>Carte des loyers</strong> (DGALN / OLAP), also under the Licence Ouverte.
+      EV charger data: <strong>IRVE</strong> consolidation (transport.data.gouv.fr). Life expectancy: <strong>INSEE</strong>.<br>
+      This site is independent and not endorsed by the DGFiP or INSEE.<br>
+      Prices are median transaction prices per m² of living area for houses and apartments combined, half-year (S1) compared year on year.
+    </p>
+
+    <p class="footer-attribution">
+      Base DVF — <a href="https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres/" target="_blank" rel="noopener">data.gouv.fr/demandes-de-valeurs-foncieres</a>
+      · Licence — <a href="https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licence-Ouverte-v2.0.pdf" target="_blank" rel="noopener">Licence Ouverte 2.0</a>
+    </p>
+  </div>
+</footer>
+</body>
+</html>

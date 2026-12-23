@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%231a3d5c'/%3E%3Ctext x='50' y='70' font-size='60' text-anchor='middle' fill='white' font-family='Arial,sans-serif' font-weight='bold'%3EF%3C/text%3E%3C/svg%3E">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Why We Built France Housing Data | France Housing Data</title>
+  <meta name="description" content="France publishes some of the best housing data in Europe — and buries it. Here is why we turned Base DVF, INSEE and DPE files into one free, transparent site covering all 97 départements.">
+  
+  <link rel="alternate" type="application/rss+xml" title="France Housing Data Blog" href="https://france-housing.dataindp.com/feed.xml">
+  <link rel="canonical" href="https://france-housing.dataindp.com/blog/why-we-built-this-site.html">
+  <meta property="og:title" content="Why We Built France Housing Data | France Housing Data">
+  <meta property="og:description" content="France publishes some of the best housing data in Europe — and buries it. Here is why we turned Base DVF, INSEE and DPE files into one free, transparent site covering all 97 départements.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://france-housing.dataindp.com/blog/why-we-built-this-site.html">
+  <meta property="og:site_name" content="France Housing Data">
+  <meta property="og:image" content="https://france-housing.dataindp.com/static/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "France Housing Data",
+  "url": "https://france-housing.dataindp.com",
+  "description": "French house prices by département: median prices per m², annual change, transaction volumes and fair-value valuations from official DVF and INSEE data.",
+  "publisher": {
+    "@type": "Organization",
+    "name": "France Housing Data",
+    "url": "https://france-housing.dataindp.com"
+  }
+}
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+  <link rel="stylesheet" href="../static/style.css?v=20261223a">
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2850461542641038"
+       crossorigin="anonymous"></script>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-RPS0MR3SX5"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-RPS0MR3SX5');
+  </script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container">
+    <div class="header-top">
+      <a href="../" class="logo">France Housing Data</a>
+    </div>
+    <nav>
+      <a href="../">Home</a>
+      <a href="../areas.html">All Départements</a>
+      <a href="../rankings/most-undervalued.html">Fair Value</a>
+      <a href="../rankings/best-market-score.html">Market Score</a>
+      <a href="../rankings/most-expensive.html">Rankings</a>
+      <a href="../blog/">Blog</a>
+      <a href="../methodology.html">Methodology</a>
+      <a href="../about.html">About</a>
+    </nav>
+  </div>
+</header>
+
+<div class="container ad-slot ad-top">
+</div>
+
+<main class="container">
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Why We Built France Housing Data",
+  "description": "France publishes some of the best housing data in Europe \u2014 and buries it. Here is why we turned Base DVF, INSEE and DPE files into one free, transparent site covering all 97 d\u00e9partements.",
+  "datePublished": "2026-12-23",
+  "dateModified": "2026-12-23",
+  "inLanguage": "en",
+  "author": {"@type": "Organization", "name": "France Housing Data", "url": "https://france-housing.dataindp.com"},
+  "publisher": {"@type": "Organization", "name": "France Housing Data", "url": "https://france-housing.dataindp.com"},
+  "mainEntityOfPage": "https://france-housing.dataindp.com/blog/why-we-built-this-site.html"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://france-housing.dataindp.com/"},
+    {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://france-housing.dataindp.com/blog/"},
+    {"@type": "ListItem", "position": 3, "name": "Why We Built France Housing Data", "item": "https://france-housing.dataindp.com/blog/why-we-built-this-site.html"}
+  ]
+}
+</script>
+
+<article class="blog-post">
+<p class="breadcrumb">
+  <a href="../">Home</a> ›
+  <a href="../blog/">Blog</a> ›
+  Why We Built France Housing Data
+</p>
+
+<h1>Why We Built France Housing Data</h1>
+<p class="post-meta-header">
+  <span class="post-category">Inside the Site</span>
+  · Published 2026-12-23
+  
+  · 5 min read
+</p>
+
+<div class="post-content">
+  <p class='lead'>France may have the best public housing data in Europe. Every property sale, every census, every energy rating — all published, all free. The problem is that it arrives as dozens of raw CSV files across four different public portals. We built this site to fix that.</p>
+
+<h2>The data was always there</h2>
+<p>When a property changes hands in France, the transaction is notarised and reported to the tax administration. Those records end up in <strong>Base DVF</strong>, published by the DGFiP: price, living area, rooms, land, date, commune — sale by sale. INSEE publishes population, dwellings and income by département. The ADEME keeps the DPE energy-diagnosis database. The observatoire des loyers tracks rents. CAF, SDES, the fire services — more layers still.</p>
+<p>Each source is individually excellent. Together they are unusable for a normal person: different formats, different geographies, different update rhythms, and no common key. If you want to know whether Hérault is cheaper than Gironde relative to local incomes, you would spend a weekend with a spreadsheet before answering.</p>
+
+<h2>What we did instead</h2>
+<p>This site processes those public files into one consistent picture across all <strong>97 départements</strong>:</p>
+<ul>
+<li><strong>Prices and momentum</strong> — median €/m², annual change and transaction counts computed directly from Base DVF sales, with a 6-year price history per area.</li>
+<li><strong>Fair value</strong> — a regression that asks what each département <em>should</em> cost given local incomes, rents and unemployment, and flags over- and undervaluation. The methodology is published in full.</li>
+<li><strong>Market Score</strong> — eight indicators (yield, affordability, momentum, demand, energy risk and more) combined into one 0–100 figure, with every weight disclosed.</li>
+<li><strong>Population × price momentum</strong> — where people are moving and whether prices have followed.</li>
+<li><strong>Ownership costs</strong> — notaire fees, taxe foncière, short-term rental rules and second-home rates for each area.</li>
+</ul>
+<p>The spread is enormous: in the current window, the median price in Paris sits near <strong>€9,857/m²</strong> while in Creuse it is around <strong>€925/m²</strong>. France is not one housing market; it is ninety-seven.</p>
+
+<h2>The rules we set for ourselves</h2>
+<ul>
+<li><strong>No login, no paywall, no email wall.</strong> Public data should stay public.</li>
+<li><strong>Show the method.</strong> Every model on the site — fair value, Market Score, the momentum quadrants — has its formula and weights published on the methodology page.</li>
+<li><strong>Cite the source, date the numbers.</strong> Every figure carries its source window (S1 2026 for the DVF data on this site) so old numbers cannot masquerade as new ones.</li>
+<li><strong>No predictions.</strong> We describe what the data shows. We do not sell forecasts.</li>
+</ul>
+
+<h2>How to use it</h2>
+<p>Start with the <a href="/">overview map</a> and the rankings — cheapest, most expensive, fastest-rising, best yield. Then open any département page: you will find its price history, fair value verdict, Market Score with all eight axes, the main communes by transaction volume, and the practical costs of buying there. Each area page links to neighbours, so you can compare a coast against its inland alternatives in two clicks.</p>
+<p>This blog will run alongside the data — short posts on how to read the models, what changed in the latest data window, and notes from working with official French sources. One post a week; the next few are already scheduled.</p>
+</div>
+
+<hr>
+
+<div class="related-links">
+  <h3>Explore the data</h3>
+  <ul>
+    <li><a href="../">France Housing Market Overview</a></li>
+    <li><a href="../areas.html">All 97 Départements</a></li>
+    <li><a href="../rankings/most-undervalued.html">Fair Value Rankings</a></li>
+    <li><a href="../population-momentum.html">Population × Price Momentum</a></li>
+    <li><a href="../methodology.html">Methodology</a></li>
+  </ul>
+</div>
+
+<p class="methodology">
+  <strong>About this article:</strong> part of the France Housing Data blog, written from
+  official French sources — Base DVF (DGFiP) transaction data and INSEE statistics.
+  It explains how the site works and how to read the data; it is not investment
+  advice. Figures are fixed as of the publication date shown above.
+</p>
+
+</article>
+
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>&copy; 2026 France Housing Data. French property transaction data from Base DVF (DGFiP), published under the Licence Ouverte / Open Licence 2.0.</p>
+    <nav>
+      <a href="../">Home</a>
+      <a href="../areas.html">All Départements</a>
+      <a href="../rankings/most-undervalued.html">Fair Value</a>
+      <a href="../rankings/best-market-score.html">Market Score</a>
+      <a href="../rankings/most-expensive.html">Rankings</a>
+      <a href="../blog/">Blog</a>
+      <a href="../methodology.html">Methodology</a>
+      <a href="../about.html">About</a>
+      <a href="../contact.html">Contact</a>
+    </nav>
+
+    <p class="disclaimer">
+      Price data: <strong>Base DVF — Demandes de valeurs foncières (DGFiP)</strong>. Used under the
+      <a href="https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licence-Ouverte-v2.0.pdf" target="_blank" rel="noopener">Licence Ouverte / Open Licence 2.0</a>.
+      Income and unemployment data: <strong>INSEE</strong> (Filosofi, Taux de chômage localisé).
+      Rent data: <strong>Carte des loyers</strong> (DGALN / OLAP), also under the Licence Ouverte.
+      EV charger data: <strong>IRVE</strong> consolidation (transport.data.gouv.fr). Life expectancy: <strong>INSEE</strong>.<br>
+      This site is independent and not endorsed by the DGFiP or INSEE.<br>
+      Prices are median transaction prices per m² of living area for houses and apartments combined, half-year (S1) compared year on year.
+    </p>
+
+    <p class="footer-attribution">
+      Base DVF — <a href="https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres/" target="_blank" rel="noopener">data.gouv.fr/demandes-de-valeurs-foncieres</a>
+      · Licence — <a href="https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licence-Ouverte-v2.0.pdf" target="_blank" rel="noopener">Licence Ouverte 2.0</a>
+    </p>
+  </div>
+</footer>
+</body>
+</html>
