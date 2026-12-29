@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%231a3d5c'/%3E%3Ctext x='50' y='70' font-size='60' text-anchor='middle' fill='white' font-family='Arial,sans-serif' font-weight='bold'%3EF%3C/text%3E%3C/svg%3E">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Is Your Département Overpriced? The Fair Value Map, Explained | France Housing Data</title>
+  <meta name="description" content="Paris prices sit about 25% below what local incomes and rents justify, while Hérault trades 29% above. How our cross-sectional fair value model works — and where it can mislead.">
+  
+  <link rel="alternate" type="application/rss+xml" title="France Housing Data Blog" href="https://france-housing.dataindp.com/feed.xml">
+  <link rel="canonical" href="https://france-housing.dataindp.com/blog/fair-value-map-explained.html">
+  <meta property="og:title" content="Is Your Département Overpriced? The Fair Value Map, Explained | France Housing Data">
+  <meta property="og:description" content="Paris prices sit about 25% below what local incomes and rents justify, while Hérault trades 29% above. How our cross-sectional fair value model works — and where it can mislead.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://france-housing.dataindp.com/blog/fair-value-map-explained.html">
+  <meta property="og:site_name" content="France Housing Data">
+  <meta property="og:image" content="https://france-housing.dataindp.com/static/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "France Housing Data",
+  "url": "https://france-housing.dataindp.com",
+  "description": "French house prices by département: median prices per m², annual change, transaction volumes and fair-value valuations from official DVF and INSEE data.",
+  "publisher": {
+    "@type": "Organization",
+    "name": "France Housing Data",
+    "url": "https://france-housing.dataindp.com"
+  }
+}
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+  <link rel="stylesheet" href="../static/style.css?v=20261223a">
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2850461542641038"
+       crossorigin="anonymous"></script>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-RPS0MR3SX5"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-RPS0MR3SX5');
+  </script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container">
+    <div class="header-top">
+      <a href="../" class="logo">France Housing Data</a>
+    </div>
+    <nav>
+      <a href="../">Home</a>
+      <a href="../areas.html">All Départements</a>
+      <a href="../rankings/most-undervalued.html">Fair Value</a>
+      <a href="../rankings/best-market-score.html">Market Score</a>
+      <a href="../rankings/most-expensive.html">Rankings</a>
+      <a href="../blog/">Blog</a>
+      <a href="../methodology.html">Methodology</a>
+      <a href="../about.html">About</a>
+    </nav>
+  </div>
+</header>
+
+<div class="container ad-slot ad-top">
+</div>
+
+<main class="container">
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Is Your D\u00e9partement Overpriced? The Fair Value Map, Explained",
+  "description": "Paris prices sit about 25% below what local incomes and rents justify, while H\u00e9rault trades 29% above. How our cross-sectional fair value model works \u2014 and where it can mislead.",
+  "datePublished": "2026-12-30",
+  "dateModified": "2026-12-30",
+  "inLanguage": "en",
+  "author": {"@type": "Organization", "name": "France Housing Data", "url": "https://france-housing.dataindp.com"},
+  "publisher": {"@type": "Organization", "name": "France Housing Data", "url": "https://france-housing.dataindp.com"},
+  "mainEntityOfPage": "https://france-housing.dataindp.com/blog/fair-value-map-explained.html"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://france-housing.dataindp.com/"},
+    {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://france-housing.dataindp.com/blog/"},
+    {"@type": "ListItem", "position": 3, "name": "Is Your D\u00e9partement Overpriced? The Fair Value Map, Explained", "item": "https://france-housing.dataindp.com/blog/fair-value-map-explained.html"}
+  ]
+}
+</script>
+
+<article class="blog-post">
+<p class="breadcrumb">
+  <a href="../">Home</a> ›
+  <a href="../blog/">Blog</a> ›
+  Is Your Département Overpriced? The Fair Value Map, Explained
+</p>
+
+<h1>Is Your Département Overpriced? The Fair Value Map, Explained</h1>
+<p class="post-meta-header">
+  <span class="post-category">Methodology</span>
+  · Published 2026-12-30
+  
+  · 7 min read
+</p>
+
+<div class="post-content">
+  <p class='lead'>A price alone tells you nothing. €4,000/m² is expensive in Nièvre and a bargain on the Côte d'Azur. The interesting question is whether a price makes sense <em>for that place</em> — what local incomes, rents and the labour market can support. That is what the fair value model tries to answer.</p>
+
+<h2>The model in one paragraph</h2>
+<p>For the 95 départements with complete data, we regress the log of the DVF median price per m² on three fundamentals: the log of median living standards (Filosofi income), the log of the observed rent per m² (Carte des loyers), and the unemployment rate (INSEE). It is a plain cross-sectional OLS — no black box:</p>
+<p><code>log(price) = 0.59 + 0.39·log(income) + 1.40·log(rent) − 0.007·unemployment</code></p>
+<p>The model explains <strong>R² ≈ 0.81</strong> of the variance in departmental prices. Each département's residual — the gap between its actual price and the price the model predicts from its fundamentals — is its <strong>fair value %</strong>. Positive means trading above what its fundamentals justify; negative means below.</p>
+
+<h2>What it says right now</h2>
+<p>The current window (S1 2026 DVF data, 2021 income, 2025 rents) puts the big French regional metros and the sunny south clearly on the expensive side, and Paris on the other:</p>
+<ul>
+<li><strong>Alpes-Maritimes: +46%</strong> above fair value — the most stretched département in France.</li>
+<li><strong>Haute-Garonne (Toulouse): +31%</strong>, <strong>Hérault (Montpellier): +29%</strong>, <strong>Gironde (Bordeaux): +27%</strong>, <strong>Rhône (Lyon): +23%</strong>.</li>
+<li><strong>Paris: −25%</strong> below fair value — a 2015-style assessment that surprises people, but follows directly from the inputs: rents have stagnated while prices near €9,900/m² remain more than triple the national median.</li>
+<li>Most of the rest — Nord, Bouches-du-Rhône, Loire-Atlantique — sit within ±15% of the line, our <em>fair</em> band.</li>
+</ul>
+<p>The pattern is the mirror image of the last cycle: the post-Covid demand shift towards space, sun and secondary homes compressed big-city prices and bid up coastal and southern markets. The model simply prices that in.</p>
+
+<h2>How to read the verdicts</h2>
+<p>Verdicts use fixed bands: <strong>overvalued</strong> above +15%, <strong>undervalued</strong> below −15%, fair in between. A +29% département is not a crash prediction — it says the current price needs above-average income growth, rent growth, or both, to be justified by fundamentals. Undervalued does not mean cheap in absolute terms; it means the price is low <em>relative to what locals earn and pay in rent</em>.</p>
+
+<h2>Where it can mislead</h2>
+<ul>
+<li><strong>Second homes.</strong> In Tourist-heavy départements, part of demand does not come from local incomes at all. Parisian buyers do not earn Alpes-Maritimes wages — they bring them. The model will read that as overvaluation, which is fair as a description but not a signal that prices must converge down.</li>
+<li><strong>It is a snapshot, not a forecast.</strong> Residuals can stay positive for years, and the inputs (income 2021, rents 2025, prices S1 2026) have different vintages.</li>
+<li><strong>Département averages hide communes.</strong> A single Hérault median blends Montpellier with inland villages 100 km apart.</li>
+<li><strong>Rent data coverage.</strong> Carte des loyers observes advertised rents in covered zones; thin markets extrapolate.</li>
+</ul>
+<p>Use it as a discipline, not an oracle: it is one consistent answer to "is this expensive for here?" — with the formula on the <a href="/methodology.html">methodology page</a> so you can argue with it. That is the point.</p>
+</div>
+
+<hr>
+
+<div class="related-links">
+  <h3>Explore the data</h3>
+  <ul>
+    <li><a href="../">France Housing Market Overview</a></li>
+    <li><a href="../areas.html">All 97 Départements</a></li>
+    <li><a href="../rankings/most-undervalued.html">Fair Value Rankings</a></li>
+    <li><a href="../population-momentum.html">Population × Price Momentum</a></li>
+    <li><a href="../methodology.html">Methodology</a></li>
+  </ul>
+</div>
+
+<p class="methodology">
+  <strong>About this article:</strong> part of the France Housing Data blog, written from
+  official French sources — Base DVF (DGFiP) transaction data and INSEE statistics.
+  It explains how the site works and how to read the data; it is not investment
+  advice. Figures are fixed as of the publication date shown above.
+</p>
+
+</article>
+
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>&copy; 2026 France Housing Data. French property transaction data from Base DVF (DGFiP) · S1 2026, published under the Licence Ouverte / Open Licence 2.0. ·
+      <span class="data-as-of">Data as of 2026-12-30</span></p>
+    <nav>
+      <a href="../">Home</a>
+      <a href="../areas.html">All Départements</a>
+      <a href="../rankings/most-undervalued.html">Fair Value</a>
+      <a href="../rankings/best-market-score.html">Market Score</a>
+      <a href="../rankings/most-expensive.html">Rankings</a>
+      <a href="../blog/">Blog</a>
+      <a href="../methodology.html">Methodology</a>
+      <a href="../about.html">About</a>
+      <a href="../contact.html">Contact</a>
+    </nav>
+
+    <p class="disclaimer">
+      Price data: <strong>Base DVF — Demandes de valeurs foncières (DGFiP)</strong>. Used under the
+      <a href="https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licence-Ouverte-v2.0.pdf" target="_blank" rel="noopener">Licence Ouverte / Open Licence 2.0</a>.
+      Income and unemployment data: <strong>INSEE</strong> (Filosofi, Taux de chômage localisé).
+      Rent data: <strong>Carte des loyers</strong> (DGALN / OLAP), also under the Licence Ouverte.
+      EV charger data: <strong>IRVE</strong> consolidation (transport.data.gouv.fr). Life expectancy: <strong>INSEE</strong>.<br>
+      This site is independent and not endorsed by the DGFiP or INSEE.<br>
+      Prices are median transaction prices per m² of living area for houses and apartments combined, half-year (S1) compared year on year.
+    </p>
+
+    <p class="footer-attribution">
+      Base DVF — <a href="https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres/" target="_blank" rel="noopener">data.gouv.fr/demandes-de-valeurs-foncieres</a>
+      · Licence — <a href="https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licence-Ouverte-v2.0.pdf" target="_blank" rel="noopener">Licence Ouverte 2.0</a>
+    </p>
+  </div>
+</footer>
+</body>
+</html>
